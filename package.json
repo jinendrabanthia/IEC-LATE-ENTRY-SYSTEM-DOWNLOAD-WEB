@@ -2,7 +2,7 @@
   "name": "iec-late-entry-system-download-web",
   "version": "1.0.0",
   "private": true,
-  "description": "Official download website for the Late Entry Management mobile app",
+  "description": "Official download website for the Hostel Management mobile app",
   "scripts": {
     "dev": "python -m http.server 8080",
     "start": "python -m http.server 8080"

@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="styles/main.css" />
-  <link rel="stylesheet" href="styles/loader-about.css" />
+  <link rel="stylesheet" href="styles/main.css?v=3" />
+  <link rel="stylesheet" href="styles/loader-about.css?v=3" />
 </head>
 <body class="antialiased bg-white relative overflow-x-hidden">
   <!-- Loader Screen -->
@@ -29,10 +29,10 @@
         <div class="loader-progress-bar"></div>
       </div>
       <div class="loader-steps" aria-live="polite" aria-label="Initialization steps">
-        <span class="loader-step" data-step="1">Initializing</span>
-        <span class="loader-step" data-step="2">Loading Assets</span>
-        <span class="loader-step" data-step="3">Preparing UI</span>
-        <span class="loader-step" data-step="4">Ready</span>
+        <span class="loader-step">Initializing</span>
+        <span class="loader-step">Loading Assets</span>
+        <span class="loader-step">Preparing UI</span>
+        <span class="loader-step">Ready</span>
       </div>
       <span class="loader-version">v1.0.0</span>
     </div>
@@ -96,7 +96,7 @@
                 <img src="assets/logos/app-logo.jpg" alt="Hostel Management App Logo" class="w-36 h-36 sm:w-40 sm:h-40 rounded-full object-cover" loading="eager" />
               </div>
               <div>
-                <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#0f3d3a]">Late Entry Management</h1>
+                <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#0f3d3a]">Hostel Management</h1>
                 <p class="text-sm sm:text-base text-slate-600 mt-2 font-medium">Hostel Late-Entry &amp; Gate Platform</p>
               </div>
             </div>
@@ -485,7 +485,7 @@
       </div>
 
       <div id="contact" class="pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-        <p>&copy; 2026 Late Entry Management</p>
+        <p>&copy; 2026 Hostel Management</p>
         <div class="flex flex-wrap items-center justify-center gap-6 font-medium">
           <a href="about.html" class="hover:text-[#0f3d3a]">About</a>
           <a href="features.html" class="hover:text-[#0f3d3a]">Features</a>
@@ -496,86 +496,6 @@
     </div>
   </footer>
 
-  <!-- About Modal -->
-  <div id="modal-about" data-modal class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-about-title">
-    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 max-h-[85vh] overflow-y-auto space-y-5">
-      <div class="flex items-start justify-between gap-4">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-orange-600">About the Platform</span>
-          <h2 id="modal-about-title" class="text-xl font-extrabold text-[#0f3d3a] mt-1">Hostel Management System</h2>
-        </div>
-        <button type="button" data-close-modal aria-label="Close About dialog" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold flex items-center justify-center cursor-pointer">&times;</button>
-      </div>
-      <p class="text-sm text-slate-600 leading-relaxed">
-        The Late Entry Management System digitizes every step of campus hostel movement—replacing manual paper registers with verified digital outing permissions, monthly late-entry tracking, and real-time barcode gate verification.
-      </p>
-      <div class="grid sm:grid-cols-2 gap-4">
-        <div class="rounded-2xl border border-slate-200 p-4">
-          <h3 class="font-bold text-[#0f3d3a] text-sm">Role-Specific Workflows</h3>
-          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Tailored screens for Students, Club Coordinators, Faculty, Wardens, Gate Guards, and Super Admins.</p>
-        </div>
-        <div class="rounded-2xl border border-slate-200 p-4">
-          <h3 class="font-bold text-[#0f3d3a] text-sm">Backend-Enforced Security</h3>
-          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Powered by Java Spring Boot, PostgreSQL, and JWT authentication so quotas and permissions stay tamper-proof.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- FAQ Modal -->
-  <div id="modal-faq" data-modal class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-faq-title">
-    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 max-h-[85vh] overflow-y-auto space-y-5">
-      <div class="flex items-start justify-between gap-4">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-orange-600">Frequently Asked Questions</span>
-          <h2 id="modal-faq-title" class="text-2xl font-extrabold text-[#0f3d3a] mt-1">Got Questions? We've Got Answers</h2>
-        </div>
-        <button type="button" data-close-modal aria-label="Close FAQ dialog" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold flex items-center justify-center cursor-pointer">&times;</button>
-      </div>
-      <div class="space-y-3">
-        <details class="rounded-2xl border border-slate-200 p-4 group" open>
-          <summary class="flex items-center justify-between gap-4 font-bold text-sm text-[#0f3d3a] cursor-pointer list-none">
-            <span>How does the 5/month late-entry limit work?</span>
-            <span class="text-lg font-bold text-slate-400 group-open:rotate-45 transition-transform">+</span>
-          </summary>
-          <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">
-            Each student can have up to 5 approved late entries per calendar month. The quota automatically resets on the 1st of every month. Once 5 entries are used, further normal requests are blocked and notifications are sent to the Hostel Warden and Student Affairs.
-          </p>
-        </details>
-
-        <details class="rounded-2xl border border-slate-200 p-4 group">
-          <summary class="flex items-center justify-between gap-4 font-bold text-sm text-[#0f3d3a] cursor-pointer list-none">
-            <span>How do I install the Android APK on my phone?</span>
-            <span class="text-lg font-bold text-slate-400 group-open:rotate-45 transition-transform">+</span>
-          </summary>
-          <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">
-            Tap <strong>Android APK</strong>, open the downloaded file, allow installation from your browser or file manager if prompted, and tap <strong>Install</strong>. Requires Android 8.0 or higher.
-          </p>
-        </details>
-
-        <details class="rounded-2xl border border-slate-200 p-4 group">
-          <summary class="flex items-center justify-between gap-4 font-bold text-sm text-[#0f3d3a] cursor-pointer list-none">
-            <span>Can I explore the app without a college login?</span>
-            <span class="text-lg font-bold text-slate-400 group-open:rotate-45 transition-transform">+</span>
-          </summary>
-          <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">
-            Yes! The APK includes a built-in <strong>Demo Mode</strong> on the login screen—simply pick any of the 6 roles (Student, Coordinator, Faculty, Warden, Guard, or Super Admin) to explore its screens.
-          </p>
-        </details>
-
-        <details class="rounded-2xl border border-slate-200 p-4 group">
-          <summary class="flex items-center justify-between gap-4 font-bold text-sm text-[#0f3d3a] cursor-pointer list-none">
-            <span>Is my personal data stored inside the gate barcode?</span>
-            <span class="text-lg font-bold text-slate-400 group-open:rotate-45 transition-transform">+</span>
-          </summary>
-          <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">
-            No. The app generates an opaque signed token—personal details are never encoded in the barcode itself, and gate guards only see the minimum information needed to verify entry or exit.
-          </p>
-        </details>
-      </div>
-    </div>
-  </div>
-
-  <script src="scripts/main.js"></script>
+  <script src="scripts/main.js?v=3"></script>
 </body>
 </html>

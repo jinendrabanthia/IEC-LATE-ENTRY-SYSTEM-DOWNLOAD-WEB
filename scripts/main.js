@@ -4,7 +4,7 @@
 (function() {
   const loaderScreen = document.getElementById('loader-screen');
   const loaderSteps = document.querySelectorAll('.loader-step');
-  const progressBar = document.querySelector('.loader-progress-bar');
+  const progressBar = document.querySelector('.loader-progress');
 
   if (!loaderScreen) return;
 
@@ -134,86 +134,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
     });
-  }
-
-  // Copy SHA-256 Checksum Button
-  const copyBtns = document.querySelectorAll('[data-copy-text]');
-  copyBtns.forEach((btn) => {
-    btn.addEventListener('click', async () => {
-      const text = btn.dataset.copyText;
-      try {
-        await navigator.clipboard.writeText(text);
-        const orig = btn.textContent;
-        btn.textContent = 'Copied!';
-        setTimeout(() => { btn.textContent = orig; }, 1800);
-      } catch {
-        // Clipboard blocked
-      }
-    });
-  });
-
-  // Auto-detect optional logos
-  const logoImages = document.querySelectorAll('[data-optional-logo]');
-  logoImages.forEach((img) => {
-    img.addEventListener('load', () => {
-      img.classList.remove('hidden');
-      const slot = img.closest('.logo-slot');
-      if (slot) {
-        slot.classList.add('has-image');
-        const placeholder = slot.querySelector('[data-logo-placeholder]');
-        if (placeholder) placeholder.classList.add('hidden');
-      }
-    });
-    img.addEventListener('error', () => {
-      img.classList.add('hidden');
-    });
-  });
-
-  // About & FAQ Modals
-  const openModal = (name) => {
-    const modal = document.getElementById(`modal-${name}`);
-    if (!modal) return;
-    modal.classList.remove('hidden');
-    modal.classList.add('flex');
-    document.body.classList.add('overflow-hidden');
-  };
-
-  const closeAllModals = () => {
-    document.querySelectorAll('[data-modal]').forEach((m) => {
-      m.classList.add('hidden');
-      m.classList.remove('flex');
-    });
-    document.body.classList.remove('overflow-hidden');
-  };
-
-  document.querySelectorAll('[data-open-modal]').forEach((trigger) => {
-    trigger.addEventListener('click', (e) => {
-      e.preventDefault();
-      if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
-        mobileMenu.classList.add('hidden');
-        if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
-      }
-      openModal(trigger.dataset.openModal);
-    });
-  });
-
-  document.querySelectorAll('[data-close-modal]').forEach((btn) => {
-    btn.addEventListener('click', closeAllModals);
-  });
-
-  document.querySelectorAll('[data-modal]').forEach((modal) => {
-    modal.addEventListener('click', (e) => {
-      if (e.target === modal) closeAllModals();
-    });
-  });
-
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeAllModals();
-  });
-
-  const modalParam = new URLSearchParams(window.location.search).get('modal');
-  if (modalParam === 'about' || modalParam === 'faq') {
-    openModal(modalParam);
   }
 
   // Header shadow, back-to-top button

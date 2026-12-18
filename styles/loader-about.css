@@ -97,8 +97,6 @@
 .delay-2 { animation-delay: 0.16s; }
 .delay-3 { animation-delay: 0.24s; }
 .delay-4 { animation-delay: 0.32s; }
-.delay-5 { animation-delay: 0.4s; }
-.delay-6 { animation-delay: 0.48s; }
 
 .logo-frame {
   display: inline-grid; place-items: center; padding: 6px; border-radius: 50%;
@@ -324,10 +322,8 @@ header nav a.border-b-2::after { display: none; }
 }
 .cta-btn.primary:hover::after { left: 150%; }
 
-.scroll-reveal.from-left { transform: translateX(-26px); }
-.scroll-reveal.from-right { transform: translateX(26px); }
 .scroll-reveal.zoom { transform: scale(0.95); }
-.scroll-reveal.from-left.visible, .scroll-reveal.from-right.visible, .scroll-reveal.zoom.visible { transform: none; }
+.scroll-reveal.zoom.visible { transform: none; }
 
 .loader-screen .loader-content { transition: transform 0.45s ease, opacity 0.45s ease; }
 .loader-screen.hidden .loader-content { transform: scale(0.96); opacity: 0; }

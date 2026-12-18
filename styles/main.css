@@ -2,47 +2,27 @@
   /* Core Brand Colors */
   --navy: #0f3d3a;
   --navy-dark: #092a28;
-  --navy-soft: #145a55;
-  --lavender-bg: #eef8f6;
   --lavender-tint: #d7f0ec;
-  --lavender-deep: #bfe4df;
   --surface: #ffffff;
   --text-main: #111827;
   --text-muted: #4b5563;
   --text-light: #6b7280;
-  --border: #e5e7eb;
   --rose: #ea580c;
   --rose-bg: #fff4ea;
   --emerald: #059669;
   --emerald-bg: #ecfdf5;
   --amber: #d97706;
-  --amber-bg: #fff7e6;
 
-  /* CLUB IEC Brand Colors */
-  --iec-primary: #0f3d3a;
-  --iec-secondary: #ea580c;
+  /* Accent Colors */
   --iec-accent: #0d9488;
-  --iec-gold: #f59e0b;
   --iec-glow: #0ea5e9;
-  --iec-gradient-1: linear-gradient(135deg, #0f3d3a 0%, #0369a1 50%, #ea580c 100%);
-  --iec-gradient-2: linear-gradient(135deg, #0d9488 0%, #0ea5e9 50%, #ea580c 100%);
-  --iec-gradient-3: linear-gradient(135deg, #f59e0b 0%, #ea580c 50%, #0f3d3a 100%);
 
   /* Effects */
   --radius-card: 20px;
   --radius-pill: 9999px;
   --shadow-card: 0 8px 30px rgba(15, 61, 58, 0.06);
   --shadow-phone: 0 24px 60px rgba(15, 61, 58, 0.16);
-  --shadow-glow: 0 0 40px rgba(14, 165, 233, 0.3);
-  --shadow-glow-rose: 0 0 40px rgba(234, 88, 12, 0.3);
-  --shadow-glow-cyan: 0 0 40px rgba(13, 148, 136, 0.3);
 
-  /* Loader Colors */
-  --loader-bg: #071b1a;
-  --loader-text: #ffffff;
-  --loader-accent: #ea580c;
-  --loader-accent-2: #0d9488;
-  --loader-accent-3: #f59e0b;
 }
 
 @layer base {
@@ -50,13 +30,13 @@
     scroll-behavior: smooth;
     font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     color: var(--text-main);
-    background-color: #ffffff;
+    background-color: #f3faf8;
   }
 }
 
 body {
   font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  background-color: #ffffff;
+  background-color: transparent;
   color: var(--text-main);
   min-height: 100vh;
   display: flex;
@@ -105,21 +85,6 @@ main {
   transform: scale(0.98);
 }
 
-.btn-outline {
-  background-color: #ffffff;
-  color: var(--navy);
-  border: 1.5px solid rgba(15, 61, 58, 0.18);
-  border-radius: var(--radius-pill);
-  font-weight: 600;
-  transition: background-color 180ms ease, border-color 180ms ease;
-  cursor: pointer;
-}
-
-.btn-outline:hover {
-  background-color: var(--lavender-tint);
-  border-color: var(--navy);
-}
-
 /* Phone Mockup Frame */
 .phone-frame {
   background: #111827;
@@ -165,27 +130,60 @@ main {
 }
 
 /* Institutional & Club Logo Slots at Bottom of Every Page */
-.logo-slot {
-  min-height: 96px;
-  border: 2px dashed rgba(15, 61, 58, 0.22);
-  background: rgba(238, 248, 246, 0.65);
-  border-radius: 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1rem 1.25rem;
-  transition: border-color 180ms ease, background-color 180ms ease;
+/* ============================================
+   ANIMATED BACKGROUND — TEAL / AMBER AURORA + GRID
+   ============================================ */
+body {
+  background-color: transparent !important;
 }
 
-.logo-slot:hover {
-  border-color: var(--navy);
-  background: #ffffff;
+main.bg-white,
+section.bg-white,
+footer.bg-white {
+  background-color: transparent !important;
 }
 
-.logo-slot.has-image {
-  border-style: solid;
-  border-color: rgba(15, 61, 58, 0.1);
-  background: #ffffff;
+header {
+  background-color: rgba(255, 255, 255, 0.8) !important;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: -18%;
+  z-index: -2;
+  pointer-events: none;
+  background:
+    radial-gradient(36% 40% at 16% 20%, rgba(13, 148, 136, 0.22), transparent 70%),
+    radial-gradient(30% 34% at 84% 14%, rgba(14, 165, 233, 0.16), transparent 70%),
+    radial-gradient(38% 42% at 78% 82%, rgba(234, 88, 12, 0.12), transparent 70%),
+    radial-gradient(34% 36% at 22% 84%, rgba(20, 184, 166, 0.16), transparent 70%);
+  filter: blur(6px);
+  animation: page-bg-drift 26s ease-in-out infinite alternate;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(15, 61, 58, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 61, 58, 0.055) 1px, transparent 1px);
+  background-size: 54px 54px;
+  -webkit-mask-image: radial-gradient(ellipse 90% 75% at 50% 30%, #000 20%, transparent 80%);
+  mask-image: radial-gradient(ellipse 90% 75% at 50% 30%, #000 20%, transparent 80%);
+}
+
+@keyframes page-bg-drift {
+  0% { transform: translate3d(0, 0, 0) scale(1) rotate(0deg); }
+  50% { transform: translate3d(-2.5%, 2%, 0) scale(1.06) rotate(1.5deg); }
+  100% { transform: translate3d(2%, -1.5%, 0) scale(1.03) rotate(-1deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before { animation: none; }
 }
 
 /* Reduced Motion */
@@ -195,7 +193,6 @@ main {
   }
   .app-card,
   .btn-navy,
-  .btn-outline,
   .role-tab {
     transition: none;
   }
