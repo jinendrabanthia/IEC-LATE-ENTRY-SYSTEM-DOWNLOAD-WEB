@@ -3,4 +3,4 @@ Allow: /
 Disallow: /apk/README.txt
 Disallow: /ios/README.txt
 
-Sitemap: https://your-domain.com/sitemap.xml
+Sitemap: https://hostelmanagement-jinendrabanthia.netlify.app/sitemap.xml
