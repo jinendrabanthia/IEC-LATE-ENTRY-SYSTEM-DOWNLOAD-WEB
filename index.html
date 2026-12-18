@@ -3,16 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hostel Management System — Official Android APK & Platform</title>
-  <meta name="description" content="Download the official Hostel Management System Android APK. Replacing paper registers with instant late-entry approvals, barcode gate scans, and live hostel tracking." />
-  <link rel="icon" type="image/jpeg" href="assets/logos/app-logo.jpg" />
+  <title>CLUB IEC | Hostel Management System — Official Android APK & Platform</title>
+  <meta name="description" content="Download the official Hostel Management System Android APK. Built by CLUB IEC - Innovation & Entrepreneurship Cell. Replacing paper registers with instant late-entry approvals, barcode gate scans, and live hostel tracking." />
+  <link rel="icon" type="image/jpeg" href="assets/logos/iec-club-logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="styles/main.css" />
+  <style>
+    @layer utilities {
+      .font-display { font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif; }
+      .font-mono-code { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+    }
+  </style>
 </head>
-<body class="antialiased bg-white">
+<body class="antialiased bg-white relative overflow-x-hidden">
+  <!-- Animated Background Particles -->
+  <div class="iec-particles fixed inset-0 -z-10" id="bg-particles" aria-hidden="true"></div>
+  <!-- Floating IEC Logos Background -->
+  <div class="fixed inset-0 -z-10 opacity-5 pointer-events-none" id="floating-logos" aria-hidden="true"></div>
   <!-- Sticky Top Navigation (White Theme) -->
   <header class="sticky top-0 z-50 backdrop-blur-md bg-white/95 border-b border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

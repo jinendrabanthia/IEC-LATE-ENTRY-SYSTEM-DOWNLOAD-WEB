@@ -1,4 +1,5 @@
 :root {
+  /* Core Brand Colors */
   --navy: #1d2759;
   --navy-dark: #141c42;
   --navy-soft: #2c397a;
@@ -16,10 +17,25 @@
   --emerald-bg: #ecfdf5;
   --amber: #d97706;
   --amber-bg: #fffbeb;
+
+  /* CLUB IEC Brand Colors */
+  --iec-primary: #1d2759;
+  --iec-secondary: #ec4899;
+  --iec-accent: #06b6d4;
+  --iec-gold: #fbbf24;
+  --iec-glow: #a855f7;
+  --iec-gradient-1: linear-gradient(135deg, #1d2759 0%, #7c3aed 50%, #ec4899 100%);
+  --iec-gradient-2: linear-gradient(135deg, #06b6d4 0%, #a855f7 50%, #ec4899 100%);
+  --iec-gradient-3: linear-gradient(135deg, #fbbf24 0%, #ec4899 50%, #1d2759 100%);
+
+  /* Effects */
   --radius-card: 20px;
   --radius-pill: 9999px;
   --shadow-card: 0 8px 30px rgba(29, 39, 89, 0.06);
   --shadow-phone: 0 24px 60px rgba(29, 39, 89, 0.16);
+  --shadow-glow: 0 0 40px rgba(168, 85, 247, 0.3);
+  --shadow-glow-rose: 0 0 40px rgba(236, 72, 153, 0.3);
+  --shadow-glow-cyan: 0 0 40px rgba(6, 182, 212, 0.3);
 }
 
 @layer base {
