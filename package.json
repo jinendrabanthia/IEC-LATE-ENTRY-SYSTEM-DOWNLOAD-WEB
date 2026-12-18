@@ -4,7 +4,12 @@
   "private": true,
   "description": "Official download website for the Hostel Management mobile app",
   "scripts": {
+    "build:css": "tailwindcss -i ./styles/tailwind.input.css -o ./styles/tailwind.css --minify",
+    "build": "npm run build:css && node scripts/build.mjs",
     "dev": "python -m http.server 8080",
     "start": "python -m http.server 8080"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
   }
 }

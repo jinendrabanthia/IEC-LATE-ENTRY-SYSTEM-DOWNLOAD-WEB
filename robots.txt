@@ -3,4 +3,4 @@ Allow: /
 Disallow: /apk/README.txt
 Disallow: /ios/README.txt
 
-Sitemap: /sitemap.xml
+Sitemap: https://your-domain.com/sitemap.xml
