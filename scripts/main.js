@@ -1,3 +1,94 @@
+// ============================================
+// LOADER SCREEN LOGIC
+// ============================================
+(function() {
+  const loaderScreen = document.getElementById('loader-screen');
+  const loaderSteps = document.querySelectorAll('.loader-step');
+  const progressBar = document.querySelector('.loader-progress-bar');
+  
+  if (!loaderScreen) return;
+
+  // Step animation sequence
+  const steps = [
+    { index: 0, delay: 400, label: 'Initializing' },
+    { index: 1, delay: 1000, label: 'Loading Assets' },
+    { index: 2, delay: 1600, label: 'Preparing UI' },
+    { index: 3, delay: 2200, label: 'Ready' }
+  ];
+
+  // Animate steps
+  steps.forEach((step, i) => {
+    setTimeout(() => {
+      // Mark previous steps as done
+      for (let j = 0; j < i; j++) {
+        if (loaderSteps[j]) {
+          loaderSteps[j].classList.remove('active');
+          loaderSteps[j].classList.add('done');
+        }
+      }
+      // Activate current step
+      if (loaderSteps[step.index]) {
+        loaderSteps[step.index].classList.add('active');
+      }
+      // Update progress bar
+      if (progressBar) {
+        progressBar.setAttribute('aria-valuenow', Math.round((i + 1) / steps.length * 100));
+      }
+    }, step.delay);
+  });
+
+  // Hide loader after animation completes
+  const totalDuration = 2800; // ms
+  setTimeout(() => {
+    loaderScreen.classList.add('hidden');
+    loaderScreen.setAttribute('aria-busy', 'false');
+    // Trigger scroll animations after loader hides
+    document.documentElement.classList.add('loader-done');
+    // Dispatch custom event for other scripts
+    window.dispatchEvent(new CustomEvent('loaderComplete'));
+  }, totalDuration);
+
+  // Fallback: hide loader after max 5 seconds
+  setTimeout(() => {
+    if (!loaderScreen.classList.contains('hidden')) {
+      loaderScreen.classList.add('hidden');
+      loaderScreen.setAttribute('aria-busy', 'false');
+      window.dispatchEvent(new CustomEvent('loaderComplete'));
+    }
+  }, 5000);
+})();
+
+// Scroll Reveal Intersection Observer
+(function() {
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReducedMotion) {
+    document.querySelectorAll('.scroll-reveal').forEach(el => el.classList.add('visible'));
+    return;
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    rootMargin: '0px 0px -50px 0px',
+    threshold: 0.1
+  });
+
+  document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+})();
+
+// Stagger animation for lists
+(function() {
+  const staggerItems = document.querySelectorAll('.stagger-item');
+  staggerItems.forEach((item, index) => {
+    item.style.animationDelay = `${index * 0.1}s`;
+  });
+})();
+
 document.addEventListener('DOMContentLoaded', () => {
   // Mobile Navigation Toggle
   const menuBtn = document.getElementById('mobile-menu-btn');

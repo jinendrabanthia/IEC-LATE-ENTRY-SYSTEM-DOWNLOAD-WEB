@@ -8,11 +8,49 @@
   <link rel="icon" type="image/jpeg" href="assets/logos/app-logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/loader-about.css" />
 </head>
 <body class="antialiased bg-white">
+  <!-- Loader Screen -->
+  <div id="loader-screen" class="loader-screen" role="status" aria-label="Loading Hostel Management System" aria-busy="true">
+    <div class="loader-bg" aria-hidden="true"></div>
+    <div class="loader-orbit" aria-hidden="true">
+      <div class="loader-orbit-item" style="--orbit-radius: 180px; --orbit-duration: 20s; --item-size: 48px; --orbit-delay: 0s;">
+        <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
+      </div>
+      <div class="loader-orbit-item" style="--orbit-radius: 220px; --orbit-duration: 25s; --item-size: 36px; --orbit-delay: -6s;">
+        <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
+      </div>
+      <div class="loader-orbit-item" style="--orbit-radius: 150px; --orbit-duration: 18s; --item-size: 32px; --orbit-delay: -12s;">
+        <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
+      </div>
+      <div class="loader-orbit-item" style="--orbit-radius: 250px; --orbit-duration: 30s; --item-size: 28px; --orbit-delay: -18s;">
+        <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
+      </div>
+    </div>
+    <div class="loader-content">
+      <div class="loader-logo-ring">
+        <img src="assets/logos/iec-club-logo.jpg" alt="CLUB IEC Logo" class="loader-logo" loading="eager" />
+      </div>
+      <div class="loader-tagline">
+        <span class="loader-tagline-main">FOR ITER DEVELOPED BY STUDENTS OF ITER</span>
+        <span class="loader-tagline-sub">Innovation &amp; Entrepreneurship Cell</span>
+      </div>
+      <div class="loader-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Loading progress">
+        <div class="loader-progress-bar"></div>
+      </div>
+      <div class="loader-steps" aria-live="polite" aria-label="Initialization steps">
+        <span class="loader-step" data-step="1">Initializing</span>
+        <span class="loader-step" data-step="2">Loading Assets</span>
+        <span class="loader-step" data-step="3">Preparing UI</span>
+        <span class="loader-step" data-step="4">Ready</span>
+      </div>
+      <span class="loader-version">v1.0.0 &bull; CLUB IEC</span>
+    </div>
+  </div>
   <header class="sticky top-0 z-50 backdrop-blur-md bg-white/95 border-b border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16">
