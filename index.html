@@ -3,47 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CLUB IEC | Hostel Management System — Official Android APK & Platform</title>
-  <meta name="description" content="Download the official Hostel Management System Android APK. Built by CLUB IEC - Innovation & Entrepreneurship Cell. Replacing paper registers with instant late-entry approvals, barcode gate scans, and live hostel tracking." />
-  <link rel="icon" type="image/jpeg" href="assets/logos/iec-club-logo.jpg" />
+  <title>Hostel Management System — Official Android APK &amp; Platform</title>
+  <meta name="description" content="Hostel Management System for ITER: late-entry requests with a 5 per month limit, permission approvals, barcode gate scans, warden attendance, bulk CSV upload and real-time alerts to the hostel office and warden." />
+  <link rel="icon" type="image/jpeg" href="assets/logos/app-logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="styles/main.css" />
   <link rel="stylesheet" href="styles/loader-about.css" />
-  <style>
-    @layer utilities {
-      .font-display { font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif; }
-      .font-mono-code { font-family: 'JetBrains Mono', ui-monospace, monospace; }
-    }
-  </style>
 </head>
 <body class="antialiased bg-white relative overflow-x-hidden">
   <!-- Loader Screen -->
   <div id="loader-screen" class="loader-screen" role="status" aria-label="Loading Hostel Management System" aria-busy="true">
     <div class="loader-bg" aria-hidden="true"></div>
-    <div class="loader-orbit" aria-hidden="true">
-      <div class="loader-orbit-item" style="--orbit-radius: 180px; --orbit-duration: 20s; --item-size: 48px; --orbit-delay: 0s;">
-        <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-      </div>
-      <div class="loader-orbit-item" style="--orbit-radius: 220px; --orbit-duration: 25s; --item-size: 36px; --orbit-delay: -6s;">
-        <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-      </div>
-      <div class="loader-orbit-item" style="--orbit-radius: 150px; --orbit-duration: 18s; --item-size: 32px; --orbit-delay: -12s;">
-        <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-      </div>
-      <div class="loader-orbit-item" style="--orbit-radius: 250px; --orbit-duration: 30s; --item-size: 28px; --orbit-delay: -18s;">
-        <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-      </div>
-    </div>
     <div class="loader-content">
       <div class="loader-logo-ring">
-        <img src="assets/logos/iec-club-logo.jpg" alt="CLUB IEC Logo" class="loader-logo" loading="eager" />
+        <img src="assets/logos/app-logo.jpg" alt="Hostel Management App Logo" class="loader-logo" loading="eager" />
       </div>
       <div class="loader-tagline">
         <span class="loader-tagline-main">FOR ITER DEVELOPED BY STUDENTS OF ITER</span>
-        <span class="loader-tagline-sub">Innovation &amp; Entrepreneurship Cell</span>
+        <span class="loader-tagline-sub">Hostel Management System</span>
       </div>
       <div class="loader-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Loading progress">
         <div class="loader-progress-bar"></div>
@@ -54,304 +34,176 @@
         <span class="loader-step" data-step="3">Preparing UI</span>
         <span class="loader-step" data-step="4">Ready</span>
       </div>
-      <span class="loader-version">v1.0.0 &bull; CLUB IEC</span>
+      <span class="loader-version">v1.0.0</span>
     </div>
   </div>
 
-  <!-- Animated Background Particles -->
-  <div class="iec-particles fixed inset-0 -z-10" id="bg-particles" aria-hidden="true"></div>
-  <!-- Floating IEC Logos Background -->
-  <div class="fixed inset-0 -z-10 opacity-5 pointer-events-none" id="floating-logos" aria-hidden="true"></div>
-  <!-- Sticky Top Navigation - CLUB IEC EDITION -->
-  <header class="sticky top-0 z-50 backdrop-blur-xl bg-white/90 border-b border-slate-200/60 relative">
-    <!-- Animated top border -->
-    <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#ec4899] via-[#a855f7] via-[#06b6d4] to-transparent animate-gradient-shift" style="background-size: 300% 300%;"></div>
-    
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/90 border-b border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-18 lg:h-20">
-        <!-- CLUB IEC Brand Logo - HUGE & ANIMATED -->
-        <a href="index.html" class="flex items-center gap-4 group relative" aria-label="CLUB IEC - Home">
-          <!-- Orbiting mini logos -->
-          <div class="hidden lg:flex iec-orbit" style="--orbit-size: 64px; --orbit-duration: 12s;">
-            <div class="iec-orbit-item" style="--item-size: 24px; --orbit-delay: 0s;">
-              <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-            </div>
-            <div class="iec-orbit-item" style="--item-size: 20px; --orbit-delay: -4s;">
-              <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-            </div>
-            <div class="iec-orbit-item" style="--item-size: 20px; --orbit-delay: -8s;">
-              <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-            </div>
-          </div>
-          
-          <!-- Main Logo Ring -->
-          <div class="iec-logo-ring glow group-hover:scale-110 transition-transform duration-300">
-            <img src="assets/logos/iec-club-logo.jpg" alt="CLUB IEC Logo" class="iec-logo iec-logo-lg iec-logo-spin" loading="lazy" />
-          </div>
-          
-          <div class="hidden sm:block">
-            <span class="block font-extrabold text-[#1D2759] text-lg lg:text-xl leading-tight iec-gradient-text">CLUB IEC</span>
-            <span class="block text-xs sm:text-sm text-slate-500 font-semibold tracking-wide uppercase animate-slide-up delay-200" style="opacity: 0;">Innovation &amp; Entrepreneurship Cell</span>
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="assets/logos/app-logo.jpg" alt="Hostel Management App Logo" class="w-10 h-10 rounded-full object-cover shadow-sm" />
+          <div>
+            <span class="block font-bold text-[#0f3d3a] text-base leading-tight">Hostel Management</span>
+            <span class="block text-xs text-slate-500 font-medium">Late-Entry &amp; Gate Platform</span>
           </div>
         </a>
 
-        <!-- Desktop Nav with IEC branding -->
-        <nav class="hidden lg:flex items-center gap-2 lg:gap-6 text-sm font-semibold" aria-label="Main Navigation">
-          <a href="index.html" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#1D2759] to-[#7c3aed] text-white shadow-lg shadow-[#1D2759]/30 relative overflow-hidden">
-            <span class="relative z-10">Overview</span>
-            <span class="absolute inset-0 bg-gradient-to-r from-[#ec4899] to-[#a855f7] opacity-0 group-hover:opacity-100 transition-opacity"></span>
-          </a>
-          <a href="features.html" class="px-4 py-2.5 rounded-xl text-slate-600 hover:text-[#ec4899] hover:bg-[#fdf2f8] transition-all relative group">
-            <span class="relative z-10">Features &amp; Roles</span>
-            <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-gradient-to-r from-[#ec4899] to-[#a855f7] transition-all group-hover:w-full group-hover:left-0"></span>
-          </a>
-          <a href="about.html" class="px-4 py-2.5 rounded-xl text-slate-600 hover:text-[#06b6d4] hover:bg-[#ecfeff] transition-all relative group">
-            <span class="relative z-10">About IEC</span>
-            <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-gradient-to-r from-[#06b6d4] to-[#a855f7] transition-all group-hover:w-full group-hover:left-0"></span>
-          </a>
-          <a href="faq.html" class="px-4 py-2.5 rounded-xl text-slate-600 hover:text-[#fbbf24] hover:bg-[#fffbeb] transition-all relative group">
-            <span class="relative z-10">FAQ</span>
-            <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-gradient-to-r from-[#fbbf24] to-[#ec4899] transition-all group-hover:w-full group-hover:left-0"></span>
-          </a>
-          <a href="download.html" class="btn-navy px-6 py-2.5 text-sm inline-flex items-center gap-2 group relative overflow-hidden rounded-xl">
-            <span class="relative z-10">Download APK</span>
-            <img src="assets/logos/iec-club-logo.jpg" alt="" class="absolute top-1/2 right-2 w-5 h-5 rounded-full opacity-0 group-hover:opacity-100 transition-all -translate-y-1/2 iec-logo-pulse" loading="lazy" />
-            <svg class="w-4 h-4 relative z-10" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+        <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600" aria-label="Main Navigation">
+          <a href="index.html" class="text-[#0f3d3a] border-b-2 border-[#0f3d3a] pb-0.5">Overview</a>
+          <a href="features.html" class="hover:text-[#0f3d3a] transition-colors">Features &amp; Roles</a>
+          <a href="about.html" class="hover:text-[#0f3d3a] transition-colors">About</a>
+          <a href="faq.html" class="hover:text-[#0f3d3a] transition-colors">FAQ</a>
+          <a href="download.html" class="btn-navy px-5 py-2.5 text-sm inline-flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3" />
             </svg>
+            Download APK
           </a>
         </nav>
 
-        <!-- Mobile Menu Button with IEC logo -->
-        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Toggle navigation" class="lg:hidden p-2 rounded-xl text-[#1D2759] hover:bg-[#EAE6F7] cursor-pointer relative group">
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Toggle navigation" class="md:hidden p-2 rounded-xl text-[#0f3d3a] hover:bg-slate-100 cursor-pointer">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
-          <img src="assets/logos/iec-club-logo.jpg" alt="" class="absolute -top-1 -right-1 w-5 h-5 rounded-full opacity-0 group-hover:opacity-100 transition-all iec-logo-pulse" loading="lazy" />
         </button>
       </div>
     </div>
 
-    <!-- Mobile Nav Drawer -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2">
-      <a href="index.html" class="flex items-center gap-3 px-3 py-3 rounded-xl bg-[#EAE6F7] text-[#1D2759] font-semibold text-sm group">
-        <img src="assets/logos/iec-club-logo.jpg" alt="" class="w-6 h-6 rounded-full iec-logo-pulse" loading="lazy" />
-        Overview
-      </a>
-      <a href="features.html" class="flex items-center gap-3 px-3 py-3 rounded-xl text-slate-600 hover:bg-[#fdf2f8] hover:text-[#ec4899] font-semibold text-sm group">
-        <img src="assets/logos/iec-club-logo.jpg" alt="" class="w-6 h-6 rounded-full opacity-50 group-hover:opacity-100 transition-opacity" loading="lazy" />
-        Features &amp; Roles
-      </a>
-      <a href="about.html" class="flex items-center gap-3 px-3 py-3 rounded-xl text-slate-600 hover:bg-[#ecfeff] hover:text-[#06b6d4] font-semibold text-sm group">
-        <img src="assets/logos/iec-club-logo.jpg" alt="" class="w-6 h-6 rounded-full opacity-50 group-hover:opacity-100 transition-opacity" loading="lazy" />
-        About IEC
-      </a>
-      <a href="faq.html" class="flex items-center gap-3 px-3 py-3 rounded-xl text-slate-600 hover:bg-[#fffbeb] hover:text-[#fbbf24] font-semibold text-sm group">
-        <img src="assets/logos/iec-club-logo.jpg" alt="" class="w-6 h-6 rounded-full opacity-50 group-hover:opacity-100 transition-opacity" loading="lazy" />
-        FAQ
-      </a>
-      <a href="download.html" class="btn-navy w-full py-3 text-sm flex items-center justify-center gap-2 group relative overflow-hidden">
-        <span class="relative z-10">Download Android APK</span>
-        <img src="assets/logos/iec-club-logo.jpg" alt="" class="absolute right-4 w-6 h-6 rounded-full iec-logo-spin" loading="lazy" />
-      </a>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-3">
+      <a href="index.html" class="block px-3 py-2 rounded-xl bg-slate-100 text-[#0f3d3a] font-semibold text-sm">Overview</a>
+      <a href="features.html" class="block px-3 py-2 rounded-xl text-slate-600 hover:bg-slate-50 font-semibold text-sm">Features &amp; Roles</a>
+      <a href="about.html" class="block px-3 py-2 rounded-xl text-slate-600 hover:bg-slate-50 font-semibold text-sm">About</a>
+      <a href="faq.html" class="block px-3 py-2 rounded-xl text-slate-600 hover:bg-slate-50 font-semibold text-sm">FAQ</a>
+      <a href="download.html" class="btn-navy w-full py-2.5 text-sm flex items-center justify-center gap-2">Download Android APK</a>
     </div>
   </header>
 
   <main class="bg-white">
-    <!-- Pure White Hero with Dual-Phone Showcase -->
-    <section class="bg-white pt-12 pb-16 lg:pt-20 lg:pb-24 border-b border-slate-100">
+    <!-- Hero -->
+    <section class="pt-12 pb-16 lg:pt-16 lg:pb-20 border-b border-slate-100">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid lg:grid-cols-12 gap-12 items-center">
-          <!-- Left: 1. Centered Large App Logo + App Name, 2. Android & iOS Buttons, 3. Paragraph -->
-          <div class="lg:col-span-7 space-y-7 text-center">
-            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-[#1D2759] via-[#7c3aed] to-[#ec4899] text-white text-xs font-bold tracking-wider uppercase animate-slide-up shadow-lg shadow-[#1D2759]/30">
-              <img src="assets/logos/iec-club-logo.jpg" alt="" class="w-5 h-5 rounded-full iec-logo-pulse" loading="lazy" />
-              <span>CLUB IEC PRESENTS</span>
-              <img src="assets/logos/iec-club-logo.jpg" alt="" class="w-5 h-5 rounded-full iec-logo-pulse" style="animation-delay: 0.5s;" loading="lazy" />
+          <!-- Left: logo, name, download buttons, intro -->
+          <div class="lg:col-span-7 space-y-6 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-slate-200 bg-slate-50 text-[#0f3d3a] text-xs font-bold tracking-wider uppercase fade-up">
+              Built by CLUB IEC
             </div>
 
-            <div class="flex flex-col items-center gap-5">
-              <div class="relative iec-logo-ring glow animate-float" style="--size: 160px;">
-                <img src="assets/logos/iec-club-logo.jpg" alt="CLUB IEC - Innovation &amp; Entrepreneurship Cell" class="iec-logo iec-logo-2xl iec-logo-pulse" loading="eager" />
+            <div class="flex flex-col items-center gap-4 fade-up delay-1">
+              <div class="logo-frame float-soft">
+                <img src="assets/logos/app-logo.jpg" alt="Hostel Management App Logo" class="w-36 h-36 sm:w-40 sm:h-40 rounded-full object-cover" loading="eager" />
               </div>
-              <div class="hidden lg:flex items-center gap-4">
-                <img src="assets/logos/app-logo.jpg" alt="Hostel Management App" class="w-20 h-20 rounded-2xl object-cover shadow-xl animate-float-reverse" style="animation-delay: -2s;" loading="lazy" />
-                <div class="text-left">
-                  <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight iec-gradient-text">Late Entry Management</h1>
-                  <p class="text-sm sm:text-base text-slate-600 mt-1 font-medium animate-shimmer" style="background: linear-gradient(90deg, #1d2759, #ec4899, #06b6d4, #fbbf24); background-size: 300% 300%; -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Hostel Late-Entry &amp; Gate Platform</p>
-                </div>
-              </div>
-              <div class="lg:hidden text-center">
-                <h1 class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight iec-gradient-text">Late Entry Management</h1>
-                <p class="text-sm text-slate-600 mt-1 font-medium">Hostel Late-Entry &amp; Gate Platform</p>
+              <div>
+                <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#0f3d3a]">Late Entry Management</h1>
+                <p class="text-sm sm:text-base text-slate-600 mt-2 font-medium">Hostel Late-Entry &amp; Gate Platform</p>
               </div>
             </div>
 
-            <!-- Store-Style Download Buttons (Android & iOS Side-by-Side) -->
-            <div class="space-y-3">
+            <!-- Download buttons -->
+            <div class="space-y-3 fade-up delay-2">
               <div class="grid grid-cols-2 gap-3 max-w-md mx-auto">
-                <a href="apk/iec-hostel-management-v1.0.0.apk" download class="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#1D2759] via-[#7c3aed] to-[#ec4899] text-white px-5 py-4 shadow-xl shadow-[#1D2759]/30 transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl active:scale-95 animate-pulse-glow">
-                  <div class="relative z-10 flex items-center justify-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-white/20 backdrop-blur flex items-center justify-center group-hover:rotate-12 transition-transform">
-                      <svg class="w-6 h-6 text-emerald-300" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <a href="apk/iec-hostel-management-v1.0.0.apk" download class="group rounded-2xl bg-[#0f3d3a] hover:bg-[#092a28] text-white px-5 py-4 shadow-lg shadow-[#0f3d3a]/20 transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0">
+                  <div class="flex items-center justify-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-white/15 flex items-center justify-center">
+                      <svg class="w-5 h-5 text-emerald-300" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                         <path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.637.637 0 00-.83.22l-1.88 3.24a11.43 11.43 0 00-8.94 0L5.65 5.67a.643.643 0 00-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.81 10.81 0 001 18h22a10.81 10.81 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z" />
                       </svg>
                     </div>
                     <div class="text-left">
-                      <span class="block text-[9px] font-bold uppercase tracking-wider text-emerald-200 leading-none">Direct Download</span>
+                      <span class="block text-[9px] font-bold uppercase tracking-wider text-slate-300 leading-none">Direct Download</span>
                       <span class="block text-base font-extrabold text-white mt-1 whitespace-nowrap">Android APK</span>
                     </div>
                   </div>
-                  <img src="assets/logos/iec-club-logo.jpg" alt="" class="absolute bottom-2 right-2 w-8 h-8 rounded-full opacity-50 group-hover:opacity-100 group-hover:scale-110 transition-all iec-logo-spin" loading="lazy" />
                 </a>
 
-                <a href="ios/iec-hostel-management-v1.0.0.ipa" download class="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#ec4899] via-[#a855f7] to-[#06b6d4] text-white px-5 py-4 shadow-xl shadow-[#ec4899]/30 transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl active:scale-95 animate-pulse-glow-rose">
-                  <div class="relative z-10 flex items-center justify-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-white/20 backdrop-blur flex items-center justify-center group-hover:-rotate-12 transition-transform">
-                      <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <a href="ios/iec-hostel-management-v1.0.0.ipa" download class="group rounded-2xl bg-white border border-slate-200 hover:border-[#0f3d3a] text-[#0f3d3a] px-5 py-4 shadow-sm transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0">
+                  <div class="flex items-center justify-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-slate-100 flex items-center justify-center">
+                      <svg class="w-5 h-5 text-[#0f3d3a]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                         <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.67-.81 1.12-1.94.99-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1 2.97 1.07.08 2.16-.53 2.83-1.34z" />
                       </svg>
                     </div>
                     <div class="text-left">
-                      <span class="block text-[9px] font-bold uppercase tracking-wider text-pink-200 leading-none">Direct Download</span>
-                      <span class="block text-base font-extrabold text-white mt-1 whitespace-nowrap">iOS App</span>
+                      <span class="block text-[9px] font-bold uppercase tracking-wider text-slate-400 leading-none">Direct Download</span>
+                      <span class="block text-base font-extrabold mt-1 whitespace-nowrap">iOS App</span>
                     </div>
                   </div>
-                  <img src="assets/logos/iec-club-logo.jpg" alt="" class="absolute bottom-2 right-2 w-8 h-8 rounded-full opacity-50 group-hover:opacity-100 group-hover:scale-110 transition-all iec-logo-spin" style="animation-direction: reverse;" loading="lazy" />
                 </a>
               </div>
-              <div class="text-center animate-slide-up delay-800" style="opacity: 0;">
-                <a href="download.html" class="inline-flex items-center gap-2 text-sm font-semibold text-[#1D2759] hover:text-[#ec4899] transition-colors group">
-                  <span>Installation Guide &amp; Checksums</span>
-                  <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <div class="text-center">
+                <a href="download.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0f3d3a] hover:text-[#0369a1] transition-colors">
+                  Installation Guide &amp; Checksums
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
                   </svg>
-                  <img src="assets/logos/iec-club-logo.jpg" alt="" class="w-5 h-5 rounded-full iec-logo-pulse" loading="lazy" />
                 </a>
               </div>
             </div>
 
-            <!-- Trust badges -->
-            <div class="mt-12 flex flex-wrap items-center justify-center gap-6 sm:gap-10 text-xs text-slate-500 animate-slide-up delay-1000" style="opacity: 0;">
-              <div class="flex items-center gap-2">
-                <img src="assets/logos/iec-club-logo.jpg" alt="" class="w-5 h-5 rounded-full" loading="lazy" />
-                <span class="font-semibold">Built by CLUB IEC</span>
-              </div>
-              <div class="flex items-center gap-2">
-                <img src="assets/logos/iec-club-logo.jpg" alt="" class="w-5 h-5 rounded-full" loading="lazy" />
-                <span class="font-semibold">Spring Boot + PostgreSQL</span>
-              </div>
-              <div class="flex items-center gap-2">
-                <img src="assets/logos/iec-club-logo.jpg" alt="" class="w-5 h-5 rounded-full" loading="lazy" />
-                <span class="font-semibold">JWT Secured</span>
-              </div>
-              <div class="flex items-center gap-2">
-                <img src="assets/logos/iec-club-logo.jpg" alt="" class="w-5 h-5 rounded-full" loading="lazy" />
-                <span class="font-semibold">6 Roles in 1 APK</span>
-              </div>
+            <!-- Trust line -->
+            <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-slate-500 fade-up delay-3">
+              <span class="font-semibold">Spring Boot + PostgreSQL</span>
+              <span class="text-slate-300" aria-hidden="true">&bull;</span>
+              <span class="font-semibold">JWT Secured</span>
+              <span class="text-slate-300" aria-hidden="true">&bull;</span>
+              <span class="font-semibold">6 Roles in 1 APK</span>
             </div>
 
-            <div class="max-w-xl mx-auto">
-              <p class="text-lg text-slate-600 leading-relaxed">
-                Replacing paper registers with instant late-entry approvals, barcode gate scans, and live hostel tracking.
-              </p>
-            </div>
+            <p class="max-w-xl mx-auto text-base sm:text-lg text-slate-600 leading-relaxed fade-up delay-4">
+              Replacing paper registers with instant late-entry approvals, barcode gate scans, and live hostel tracking.
+            </p>
           </div>
 
-          <!-- Right Dual-Phone Showcase -->
-          <div class="lg:col-span-5 relative">
-            <!-- Orbiting IEC logos around the phone -->
-            <div class="absolute inset-0 iec-orbit" style="--orbit-size: 380px; --orbit-duration: 30s;">
-              <div class="iec-orbit-item" style="--item-size: 50px; --orbit-delay: 0s;">
-                <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-              </div>
-              <div class="iec-orbit-item" style="--item-size: 40px; --orbit-delay: -7.5s;">
-                <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-              </div>
-              <div class="iec-orbit-item" style="--item-size: 40px; --orbit-delay: -15s;">
-                <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-              </div>
-              <div class="iec-orbit-item" style="--item-size: 36px; --orbit-delay: -22.5s;">
-                <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-              </div>
-              <div class="iec-orbit-item" style="--item-size: 36px; --orbit-delay: -5s;">
-                <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-              </div>
-              <div class="iec-orbit-item" style="--item-size: 36px; --orbit-delay: -12s;">
-                <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-              </div>
-            </div>
-
-            <div class="relative flex flex-col items-center pt-8 lg:pt-0 animate-slide-right delay-300" style="opacity: 0;">
-              <!-- Phone Frame Stack -->
+          <!-- Right: phone showcase -->
+          <div class="lg:col-span-5 relative fade-up delay-3">
+            <div class="relative flex flex-col items-center">
               <div class="relative flex items-center justify-center w-full max-w-[420px]">
-                <!-- Back phones with screenshots -->
-                <div class="absolute top-4 -right-4 hidden lg:block phone-frame w-[180px] -rotate-12 opacity-60 scale-90 animate-float-reverse" style="animation-delay: -1s;">
+                <!-- Back phones -->
+                <div class="absolute top-4 -right-4 hidden lg:block phone-frame w-[180px] -rotate-12 opacity-60 scale-90 float-soft-reverse">
                   <img src="assets/screenshots/gate-scanner.jpg" alt="Gate Scanner" loading="lazy" />
-                  <div class="absolute inset-0 bg-gradient-to-tr from-[#ec4899]/20 to-transparent rounded-[28px]"></div>
                 </div>
-                <div class="absolute bottom-4 -left-4 hidden lg:block phone-frame w-[160px] rotate-6 opacity-50 scale-85 animate-float" style="animation-delay: -3s;">
+                <div class="absolute bottom-4 -left-4 hidden lg:block phone-frame w-[160px] rotate-6 opacity-50 float-soft">
                   <img src="assets/screenshots/warden-dashboard.jpg" alt="Warden Dashboard" loading="lazy" />
-                  <div class="absolute inset-0 bg-gradient-to-tl from-[#06b6d4]/20 to-transparent rounded-[28px]"></div>
-                </div>
-                <div class="absolute top-1/2 -left-6 hidden xl:block phone-frame w-[140px] -rotate-6 opacity-40 scale-80 animate-float-reverse" style="animation-delay: -5s;">
-                  <img src="assets/screenshots/super-admin.jpg" alt="Super Admin" loading="lazy" />
-                  <div class="absolute inset-0 bg-gradient-to-br from-[#a855f7]/20 to-transparent rounded-[28px]"></div>
                 </div>
 
-                <!-- Main Phone -->
-                <div class="relative z-20 phone-frame w-[300px] sm:w-[320px] lg:w-[350px] animate-float animate-pulse-glow">
+                <!-- Main phone -->
+                <div class="relative z-20 phone-frame w-[290px] sm:w-[310px] lg:w-[340px] float-soft">
                   <img id="hero-screen-img" src="assets/screenshots/login.jpg" alt="Student Portal &amp; Role Sign-In Preview" loading="eager" />
-                  <!-- Corner IEC badges on phone -->
-                  <div class="absolute top-3 left-3 iec-logo-ring">
-                    <img src="assets/logos/iec-club-logo.jpg" alt="" class="iec-logo iec-logo-sm iec-logo-spin" loading="lazy" />
-                  </div>
-                  <div class="absolute top-3 right-3 iec-logo-ring">
-                    <img src="assets/logos/iec-club-logo.jpg" alt="" class="iec-logo iec-logo-sm iec-logo-spin" style="animation-direction: reverse;" loading="lazy" />
-                  </div>
-                  <div class="absolute bottom-3 left-3 iec-logo-ring">
-                    <img src="assets/logos/iec-club-logo.jpg" alt="" class="iec-logo iec-logo-sm iec-logo-pulse" loading="lazy" />
-                  </div>
-                  <div class="absolute bottom-3 right-3 iec-logo-ring">
-                    <img src="assets/logos/iec-club-logo.jpg" alt="" class="iec-logo iec-logo-sm iec-logo-pulse" style="animation-delay: 0.5s;" loading="lazy" />
-                  </div>
                 </div>
               </div>
 
-              <!-- Screen Info -->
-              <div class="mt-6 text-center max-w-xs animate-slide-up delay-500" style="opacity: 0;">
-                <p id="hero-screen-title" class="text-sm font-bold text-[#1D2759] iec-gradient-text">Student Portal &amp; Role Sign-In</p>
+              <!-- Screen info -->
+              <div class="mt-6 text-center max-w-xs">
+                <p id="hero-screen-title" class="text-sm font-bold text-[#0f3d3a]">Student Portal &amp; Role Sign-In</p>
                 <p id="hero-screen-desc" class="text-xs text-slate-500 mt-1">Secure JWT authentication with instant Demo Mode across Student and staff roles.</p>
               </div>
 
-              <!-- Screen Switcher Pills with IEC logos -->
-              <div class="mt-6 flex flex-wrap justify-center gap-2 animate-slide-up delay-600" style="opacity: 0;" role="tablist" aria-label="App screen previews">
-                <button type="button" class="role-tab active relative px-5 py-2 rounded-xl text-xs font-semibold group" data-screen-tab
+              <!-- Screen switcher -->
+              <div class="mt-5 flex flex-wrap justify-center gap-2" role="tablist" aria-label="App screen previews">
+                <button type="button" class="role-tab active" data-screen-tab
                   data-img="assets/screenshots/login.jpg"
                   data-title="Student Portal &amp; Role Sign-In"
                   data-desc="Secure JWT authentication with instant Demo Mode across Student and staff roles.">
-                  <img src="assets/logos/iec-club-logo.jpg" alt="" class="absolute -top-1 -right-1 w-4 h-4 rounded-full opacity-0 group-hover:opacity-100 transition-opacity iec-logo-pulse" loading="lazy" />
                   Student
                 </button>
-                <button type="button" class="role-tab relative px-5 py-2 rounded-xl text-xs font-semibold group" data-screen-tab
+                <button type="button" class="role-tab" data-screen-tab
                   data-img="assets/screenshots/gate-scanner.jpg"
                   data-title="Barcode Gate Scanner"
                   data-desc="Instant camera barcode verification for Entry/Exit with duplicate scan protection.">
-                  <img src="assets/logos/iec-club-logo.jpg" alt="" class="absolute -top-1 -right-1 w-4 h-4 rounded-full opacity-0 group-hover:opacity-100 transition-opacity iec-logo-pulse" loading="lazy" />
                   Scanner
                 </button>
-                <button type="button" class="role-tab relative px-5 py-2 rounded-xl text-xs font-semibold group" data-screen-tab
+                <button type="button" class="role-tab" data-screen-tab
                   data-img="assets/screenshots/warden-dashboard.jpg"
                   data-title="Warden Dashboard"
                   data-desc="Live attendance, room capacity, cross-hostel data requests, and acting warden delegation.">
-                  <img src="assets/logos/iec-club-logo.jpg" alt="" class="absolute -top-1 -right-1 w-4 h-4 rounded-full opacity-0 group-hover:opacity-100 transition-opacity iec-logo-pulse" loading="lazy" />
                   Warden
                 </button>
-                <button type="button" class="role-tab relative px-5 py-2 rounded-xl text-xs font-semibold group" data-screen-tab
+                <button type="button" class="role-tab" data-screen-tab
                   data-img="assets/screenshots/super-admin.jpg"
                   data-title="Super Admin Console"
                   data-desc="Global system authority with user management, JWT key rotation, and audit logs.">
-                  <img src="assets/logos/iec-club-logo.jpg" alt="" class="absolute -top-1 -right-1 w-4 h-4 rounded-full opacity-0 group-hover:opacity-100 transition-opacity iec-logo-pulse" loading="lazy" />
                   Super Admin
                 </button>
               </div>
@@ -361,50 +213,50 @@
       </div>
     </section>
 
-    <!-- Key Metrics Strip (4 Individual Stat Cards) -->
+    <!-- Key Metrics Strip -->
     <section class="py-10 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-          <div class="app-card p-5 sm:p-6 flex flex-col items-center text-center">
-            <div class="w-11 h-11 rounded-2xl bg-[#EAE6F7] text-[#1D2759] flex items-center justify-center mb-3">
+          <div class="app-card p-5 sm:p-6 flex flex-col items-center text-center scroll-reveal">
+            <div class="w-11 h-11 rounded-2xl bg-[#d7f0ec] text-[#0f3d3a] flex items-center justify-center mb-3">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
               </svg>
             </div>
-            <p class="text-2xl sm:text-3xl font-extrabold text-[#1D2759] leading-none whitespace-nowrap">6</p>
+            <p class="text-2xl sm:text-3xl font-extrabold text-[#0f3d3a] leading-none whitespace-nowrap"><span data-count="6">6</span></p>
             <p class="text-xs font-bold text-slate-700 mt-1.5">Role Dashboards</p>
             <p class="text-[11px] text-slate-400 mt-0.5">Student to Admin</p>
           </div>
 
-          <div class="app-card p-5 sm:p-6 flex flex-col items-center text-center">
-            <div class="w-11 h-11 rounded-2xl bg-pink-50 text-pink-600 flex items-center justify-center mb-3">
+          <div class="app-card p-5 sm:p-6 flex flex-col items-center text-center scroll-reveal delay-1">
+            <div class="w-11 h-11 rounded-2xl bg-orange-50 text-orange-600 flex items-center justify-center mb-3">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
             </div>
-            <p class="text-2xl sm:text-3xl font-extrabold text-[#1D2759] leading-none whitespace-nowrap">5 / yr</p>
-            <p class="text-xs font-bold text-slate-700 mt-1.5">Late-Entry Quota</p>
-            <p class="text-[11px] text-slate-400 mt-0.5">Auto yearly reset</p>
+            <p class="text-2xl sm:text-3xl font-extrabold text-[#0f3d3a] leading-none whitespace-nowrap"><span data-count="5">5</span> / mo</p>
+            <p class="text-xs font-bold text-slate-700 mt-1.5">Late-Entry Limit</p>
+            <p class="text-[11px] text-slate-400 mt-0.5">Resets every month</p>
           </div>
 
-          <div class="app-card p-5 sm:p-6 flex flex-col items-center text-center">
-            <div class="w-11 h-11 rounded-2xl bg-indigo-50 text-indigo-700 flex items-center justify-center mb-3">
+          <div class="app-card p-5 sm:p-6 flex flex-col items-center text-center scroll-reveal delay-2">
+            <div class="w-11 h-11 rounded-2xl bg-teal-50 text-teal-700 flex items-center justify-center mb-3">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" />
               </svg>
             </div>
-            <p class="text-2xl sm:text-3xl font-extrabold text-[#1D2759] leading-none whitespace-nowrap">55L+</p>
+            <p class="text-2xl sm:text-3xl font-extrabold text-[#0f3d3a] leading-none whitespace-nowrap"><span data-count="55">55</span>L+</p>
             <p class="text-xs font-bold text-slate-700 mt-1.5">Record Scale</p>
             <p class="text-[11px] text-slate-400 mt-0.5">PostgreSQL ready</p>
           </div>
 
-          <div class="app-card p-5 sm:p-6 flex flex-col items-center text-center">
+          <div class="app-card p-5 sm:p-6 flex flex-col items-center text-center scroll-reveal delay-3">
             <div class="w-11 h-11 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-3">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
               </svg>
             </div>
-            <p class="text-2xl sm:text-3xl font-extrabold text-emerald-600 leading-none whitespace-nowrap">&lt;300ms</p>
+            <p class="text-2xl sm:text-3xl font-extrabold text-emerald-600 leading-none whitespace-nowrap">&lt;<span data-count="300">300</span>ms</p>
             <p class="text-xs font-bold text-slate-700 mt-1.5">p95 API Target</p>
             <p class="text-[11px] text-slate-400 mt-0.5">Fast gate scans</p>
           </div>
@@ -412,60 +264,198 @@
       </div>
     </section>
 
-    <!-- Core Capabilities Grid -->
-    <section class="py-12 lg:py-16 bg-white">
+    <!-- The Problem -->
+    <section class="py-14 lg:py-16 bg-slate-50/70 border-y border-slate-100">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-2xl mb-10">
-          <span class="text-xs font-bold uppercase tracking-wider text-pink-600">Core Platform Capabilities</span>
-          <h2 class="text-3xl font-extrabold text-[#1D2759] mt-2">Making Hostel Late-Entry Simple &amp; Hassle-Free</h2>
-          <p class="text-slate-600 mt-3">From student outing permissions to backend-enforced yearly late-entry limits and gate barcode audits.</p>
+        <div class="max-w-3xl scroll-reveal">
+          <span class="text-xs font-bold uppercase tracking-wider text-orange-600">The Problem</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f3d3a] mt-2">Paper Registers Slow Down Every Hostel</h2>
+          <p class="text-slate-600 mt-3 text-base sm:text-lg leading-relaxed">
+            Most hostels still track entry and exit on paper. Late entries are hard to verify, the monthly limit is hard to enforce, and the warden learns about problems too late.
+          </p>
         </div>
 
-        <div class="grid md:grid-cols-2 gap-6">
-          <article class="app-card p-7">
-            <div class="w-12 h-12 rounded-2xl bg-slate-100 text-[#1D2759] flex items-center justify-center mb-5">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
+        <div class="features-grid mt-8">
+          <article class="feature-card scroll-reveal">
+            <div class="feature-icon bg-rose">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 10.5a3 3 0 11-4.2 4.2M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" /></svg>
             </div>
-            <h3 class="text-xl font-bold text-[#1D2759]">5/Year Late-Entry Quota</h3>
-            <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
-              Automatically caps approved late entries at 5 per calendar year with server-side transaction locking, yearly resets, and emergency override auditing.
-            </p>
+            <h3 class="feature-title">No Live View</h3>
+            <p class="feature-description">A warden cannot see who is inside or outside without a manual round or a phone call to the gate.</p>
           </article>
-
-          <article class="app-card p-7">
-            <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-5">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 7V5a2 2 0 012-2h2m10 0h2a2 2 0 012 2v2m0 10v2a2 2 0 01-2 2h-2M7 21H5a2 2 0 01-2-2v-2M7 12h10" />
-              </svg>
+          <article class="feature-card scroll-reveal delay-1">
+            <div class="feature-icon bg-gold">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6M9 11h6M9 15h4M7 3h10a2 2 0 012 2v14a2 2 0 01-2 2H7a2 2 0 01-2-2V5a2 2 0 012-2z" /></svg>
             </div>
-            <h3 class="text-xl font-bold text-[#1D2759]">Opaque Barcode Gate Scanner</h3>
-            <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
-              Guards scan signed student tokens with instant Allowed (Green), Blocked (Red), or Special Permission (Amber) decisions and idempotency protection.
-            </p>
+            <h3 class="feature-title">Manual Quota</h3>
+            <p class="feature-description">Counting late entries by hand is slow. Students often do not know how many entries they have left.</p>
+          </article>
+          <article class="feature-card scroll-reveal delay-2">
+            <div class="feature-icon bg-cyan">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.4-1.4A2 2 0 0118 14.2V11a6 6 0 10-12 0v3.2c0 .5-.2 1-.6 1.4L4 17h5m6 0a3 3 0 11-6 0" /></svg>
+            </div>
+            <h3 class="feature-title">Slow Alerts</h3>
+            <p class="feature-description">The hostel office and warden hear about late entries hours later, or the next morning.</p>
+          </article>
+          <article class="feature-card scroll-reveal delay-3">
+            <div class="feature-icon bg-purple">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" /></svg>
+            </div>
+            <h3 class="feature-title">No Clear Record</h3>
+            <p class="feature-description">Paper registers do not link a student's request, the approval, and the gate scan in one place.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Bottom CTA Banner (White Theme) -->
-    <section class="pb-16 bg-white">
+    <!-- How It Works -->
+    <section class="py-14 lg:py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl scroll-reveal">
+          <span class="text-xs font-bold uppercase tracking-wider text-orange-600">How It Works</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f3d3a] mt-2">From Request to Gate in Four Steps</h2>
+          <p class="text-slate-600 mt-3 text-base sm:text-lg leading-relaxed">
+            One flow connects the student, the approver, the guard and the warden. Every step is saved in the same record.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-8">
+          <article class="app-card p-6 scroll-reveal">
+            <span class="inline-flex w-9 h-9 rounded-full bg-[#0f3d3a] text-white text-sm font-bold items-center justify-center">1</span>
+            <h3 class="mt-4 font-bold text-[#0f3d3a]">Student Sends a Request</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">The student picks late entry or permission, writes a note with the reason, and sends it. The app shows the remaining monthly quota.</p>
+          </article>
+          <article class="app-card p-6 scroll-reveal delay-1">
+            <span class="inline-flex w-9 h-9 rounded-full bg-[#0f3d3a] text-white text-sm font-bold items-center justify-center">2</span>
+            <h3 class="mt-4 font-bold text-[#0f3d3a]">Coordinator or Faculty Approves</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">The student coordinator reviews permission requests. Faculty or student affairs reviews late entry requests. Each decision is saved with a time and remark.</p>
+          </article>
+          <article class="app-card p-6 scroll-reveal delay-2">
+            <span class="inline-flex w-9 h-9 rounded-full bg-[#0f3d3a] text-white text-sm font-bold items-center justify-center">3</span>
+            <h3 class="mt-4 font-bold text-[#0f3d3a]">Guard Scans at the Gate</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">The guard scans the student barcode. The app shows Allowed or Blocked with the reason. Every scan is logged.</p>
+          </article>
+          <article class="app-card p-6 scroll-reveal delay-3">
+            <span class="inline-flex w-9 h-9 rounded-full bg-[#0f3d3a] text-white text-sm font-bold items-center justify-center">4</span>
+            <h3 class="mt-4 font-bold text-[#0f3d3a]">Warden Sees the Full Picture</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">The hostel dashboard shows who is in or out, recent entries and exits, pending requests, and the expected late-entry list for the day.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Capabilities -->
+    <section class="py-12 lg:py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10 scroll-reveal">
+          <span class="text-xs font-bold uppercase tracking-wider text-orange-600">Core Platform Capabilities</span>
+          <h2 class="text-3xl font-extrabold text-[#0f3d3a] mt-2">Making Hostel Late-Entry Simple &amp; Hassle-Free</h2>
+          <p class="text-slate-600 mt-3">From student permission requests to backend-enforced monthly limits, gate barcode scans, warden attendance and bulk student uploads.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card scroll-reveal">
+            <div class="feature-icon bg-rose">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+            </div>
+            <h3 class="feature-title">5/Month Late-Entry Limit</h3>
+            <p class="feature-description">Approved late entries are capped at 5 per calendar month. The server enforces the limit, so it cannot be bypassed from the app. The count resets on the 1st of every month.</p>
+          </article>
+          <article class="feature-card scroll-reveal delay-1">
+            <div class="feature-icon bg-cyan">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+            </div>
+            <h3 class="feature-title">Permission Requests with a Note</h3>
+            <p class="feature-description">A student asks for outing permission and must write why. The student coordinator approves or rejects it. Every decision is saved with the student's note.</p>
+          </article>
+          <article class="feature-card scroll-reveal delay-2">
+            <div class="feature-icon bg-purple">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h3v3h-3zM20 14v6h-3" /></svg>
+            </div>
+            <h3 class="feature-title">Barcode Gate Scanner</h3>
+            <p class="feature-description">The guard scans the student barcode. The app shows Allowed or Blocked with the reason. A student cannot be scanned twice by mistake, and every scan is logged.</p>
+          </article>
+          <article class="feature-card scroll-reveal delay-3">
+            <div class="feature-icon bg-gold">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5M5 9.5V21h14V9.5M9 21v-6h6v6" /></svg>
+            </div>
+            <h3 class="feature-title">Hostel Dashboard</h3>
+            <p class="feature-description">The warden sees who is inside, who is outside, recent entries and exits, and pending requests for their hostel on one screen.</p>
+          </article>
+          <article class="feature-card scroll-reveal">
+            <div class="feature-icon bg-emerald">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z" /></svg>
+            </div>
+            <h3 class="feature-title">Guard Late-Entry List</h3>
+            <p class="feature-description">Guards see which students are expected late today. A search bar finds any student by name or roll number.</p>
+          </article>
+          <article class="feature-card scroll-reveal delay-1">
+            <div class="feature-icon bg-navy">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" /></svg>
+            </div>
+            <h3 class="feature-title">Warden Attendance Upload</h3>
+            <p class="feature-description">Wardens mark or upload attendance from the app. The record is saved at once and any correction keeps a full audit trail.</p>
+          </article>
+          <article class="feature-card scroll-reveal delay-2">
+            <div class="feature-icon bg-rose">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5-5 5 5M12 5v12" /></svg>
+            </div>
+            <h3 class="feature-title">Bulk CSV Upload with Room Numbers</h3>
+            <p class="feature-description">Add a full hostel at once from a CSV file. Each row carries the student's room number, so room allocation is done in one upload.</p>
+          </article>
+          <article class="feature-card scroll-reveal delay-3">
+            <div class="feature-icon bg-cyan">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.4-1.4A2 2 0 0118 14.2V11a6 6 0 10-12 0v3.2c0 .5-.2 1-.6 1.4L4 17h5m6 0a3 3 0 11-6 0" /></svg>
+            </div>
+            <h3 class="feature-title">Alerts to Office and Warden</h3>
+            <p class="feature-description">Every late entry sends an alert to the hostel main office and the warden at the same time. Both stay informed without a phone call.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- Outcomes -->
+    <section class="py-14 lg:py-16 bg-slate-50/70 border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl scroll-reveal">
+          <span class="text-xs font-bold uppercase tracking-wider text-orange-600">What Changes on Campus</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f3d3a] mt-2">Less Paper. Faster Gates. Clear Records.</h2>
+          <p class="text-slate-600 mt-3 text-base sm:text-lg leading-relaxed">
+            The app does not add work for staff. It replaces steps that are already done by hand and keeps the result in one place.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-8">
+          <article class="app-card p-6 scroll-reveal">
+            <h3 class="font-bold text-[#0f3d3a]">Less Paper</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">No loose registers. Every request, approval and gate scan is stored in one database.</p>
+          </article>
+          <article class="app-card p-6 scroll-reveal delay-1">
+            <h3 class="font-bold text-[#0f3d3a]">Faster Gate Checks</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">A guard gets a clear Allowed or Blocked answer in under a second.</p>
+          </article>
+          <article class="app-card p-6 scroll-reveal delay-2">
+            <h3 class="font-bold text-[#0f3d3a]">Clear Records</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Every action has a time, a role and a reason. Nothing is easy to erase or change silently.</p>
+          </article>
+          <article class="app-card p-6 scroll-reveal delay-3">
+            <h3 class="font-bold text-[#0f3d3a]">Alerts on Time</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">The hostel office and warden get late-entry alerts as it happens, not the next day.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="py-14 lg:py-16 bg-white">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="rounded-3xl bg-white border border-slate-200 shadow-sm p-8 sm:p-12 flex flex-col md:flex-row items-center justify-between gap-8">
-          <div class="space-y-3 text-center md:text-left">
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1D2759]">Ready to try the Hostel Management APK?</h2>
-            <p class="text-slate-600 text-sm sm:text-base max-w-xl">
-              Install on any Android 8.0+ device. Switch between all 6 roles instantly in Demo Mode or connect to your Spring Boot backend.
-            </p>
-          </div>
-          <div class="flex flex-wrap justify-center gap-3 shrink-0">
-            <a href="download.html" class="btn-navy px-6 py-3.5 text-sm">
-              Download APK &amp; Guide
-            </a>
-            <a href="features.html" class="btn-outline px-6 py-3.5 text-sm">
-              Explore 6 Roles
-            </a>
+        <div class="rounded-3xl bg-[#0f3d3a] px-6 py-10 sm:p-12 text-center scroll-reveal">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Built by students of ITER, for ITER</h2>
+          <p class="text-slate-200 mt-3 max-w-2xl mx-auto">
+            Install the APK on any Android 8.0+ device, or open Demo Mode to try all 6 roles in a few minutes.
+          </p>
+          <div class="mt-6 flex flex-wrap justify-center gap-3">
+            <a href="download.html" class="cta-btn primary">Download APK</a>
+            <a href="features.html" class="cta-btn secondary">Explore 6 Roles</a>
           </div>
         </div>
       </div>
@@ -478,18 +468,14 @@
       <div class="mb-8 flex flex-col items-center justify-center gap-3">
         <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-slate-400">Powered by</p>
         <div class="flex flex-nowrap items-center justify-center gap-3 sm:gap-5 max-w-full">
-          <!-- University Logo -->
           <img src="assets/logos/university-logo.png" alt="Siksha 'O' Anusandhan University Logo" class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-contain shrink-0" />
-
           <span class="h-8 w-px bg-slate-200 shrink-0" aria-hidden="true"></span>
-
-          <!-- Club Logo -->
           <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
             <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden shrink-0">
               <img src="assets/logos/iec-club-logo.jpg" alt="Innovation &amp; Entrepreneurship Cell Logo" class="w-full h-full object-cover scale-110" />
             </div>
             <div class="text-left min-w-0">
-              <p class="text-xs sm:text-base font-extrabold text-[#1D2759] tracking-tight leading-tight">
+              <p class="text-xs sm:text-base font-extrabold text-[#0f3d3a] tracking-tight leading-tight">
                 Innovation &amp; Entrepreneurship Cell
               </p>
               <p class="text-[11px] sm:text-xs font-medium text-slate-500 mt-0.5">IEC Campus Technical &amp; Product Initiative</p>
@@ -501,62 +487,64 @@
       <div id="contact" class="pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
         <p>&copy; 2026 Late Entry Management</p>
         <div class="flex flex-wrap items-center justify-center gap-6 font-medium">
-          <a href="features.html" class="hover:text-[#1D2759]">Features</a>
-          <a href="download.html" class="hover:text-[#1D2759]">Download APK</a>
-          <a href="mailto:iec@college.edu?subject=Hostel%20Management%20APK%20Support" class="text-[#1D2759] font-bold hover:underline">Contact Us</a>
+          <a href="about.html" class="hover:text-[#0f3d3a]">About</a>
+          <a href="features.html" class="hover:text-[#0f3d3a]">Features</a>
+          <a href="download.html" class="hover:text-[#0f3d3a]">Download APK</a>
+          <a href="mailto:iec@college.edu?subject=Hostel%20Management%20APK%20Support" class="text-[#0f3d3a] font-bold hover:underline">Contact Us</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- About Modal (Opens on Click) -->
+  <!-- About Modal -->
   <div id="modal-about" data-modal class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-about-title">
     <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 max-h-[85vh] overflow-y-auto space-y-5">
       <div class="flex items-start justify-between gap-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-pink-600">About the Platform</span>
+          <span class="text-xs font-bold uppercase tracking-wider text-orange-600">About the Platform</span>
+          <h2 id="modal-about-title" class="text-xl font-extrabold text-[#0f3d3a] mt-1">Hostel Management System</h2>
         </div>
         <button type="button" data-close-modal aria-label="Close About dialog" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold flex items-center justify-center cursor-pointer">&times;</button>
       </div>
       <p class="text-sm text-slate-600 leading-relaxed">
-        The Late Entry Management System digitizes every step of campus hostel movement—replacing manual paper registers with verified digital outing permissions, yearly late-entry tracking, and real-time barcode gate verification.
+        The Late Entry Management System digitizes every step of campus hostel movement—replacing manual paper registers with verified digital outing permissions, monthly late-entry tracking, and real-time barcode gate verification.
       </p>
       <div class="grid sm:grid-cols-2 gap-4">
         <div class="rounded-2xl border border-slate-200 p-4">
-          <h3 class="font-bold text-[#1D2759] text-sm">Role-Specific Workflows</h3>
+          <h3 class="font-bold text-[#0f3d3a] text-sm">Role-Specific Workflows</h3>
           <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Tailored screens for Students, Club Coordinators, Faculty, Wardens, Gate Guards, and Super Admins.</p>
         </div>
         <div class="rounded-2xl border border-slate-200 p-4">
-          <h3 class="font-bold text-[#1D2759] text-sm">Backend-Enforced Security</h3>
+          <h3 class="font-bold text-[#0f3d3a] text-sm">Backend-Enforced Security</h3>
           <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Powered by Java Spring Boot, PostgreSQL, and JWT authentication so quotas and permissions stay tamper-proof.</p>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- FAQ Modal (Opens on Click) -->
+  <!-- FAQ Modal -->
   <div id="modal-faq" data-modal class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-faq-title">
     <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 max-h-[85vh] overflow-y-auto space-y-5">
       <div class="flex items-start justify-between gap-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-pink-600">Frequently Asked Questions</span>
-          <h2 id="modal-faq-title" class="text-2xl font-extrabold text-[#1D2759] mt-1">Got Questions? We've Got Answers</h2>
+          <span class="text-xs font-bold uppercase tracking-wider text-orange-600">Frequently Asked Questions</span>
+          <h2 id="modal-faq-title" class="text-2xl font-extrabold text-[#0f3d3a] mt-1">Got Questions? We've Got Answers</h2>
         </div>
         <button type="button" data-close-modal aria-label="Close FAQ dialog" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold flex items-center justify-center cursor-pointer">&times;</button>
       </div>
       <div class="space-y-3">
         <details class="rounded-2xl border border-slate-200 p-4 group" open>
-          <summary class="flex items-center justify-between gap-4 font-bold text-sm text-[#1D2759] cursor-pointer list-none">
-            <span>How does the 5/year late-entry limit work?</span>
+          <summary class="flex items-center justify-between gap-4 font-bold text-sm text-[#0f3d3a] cursor-pointer list-none">
+            <span>How does the 5/month late-entry limit work?</span>
             <span class="text-lg font-bold text-slate-400 group-open:rotate-45 transition-transform">+</span>
           </summary>
           <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">
-            Each student can have up to 5 approved late entries per calendar year. The quota automatically resets on the 1st of every year. Once 5 entries are used, further normal requests are blocked and notifications are sent to the Hostel Warden and Student Affairs.
+            Each student can have up to 5 approved late entries per calendar month. The quota automatically resets on the 1st of every month. Once 5 entries are used, further normal requests are blocked and notifications are sent to the Hostel Warden and Student Affairs.
           </p>
         </details>
 
         <details class="rounded-2xl border border-slate-200 p-4 group">
-          <summary class="flex items-center justify-between gap-4 font-bold text-sm text-[#1D2759] cursor-pointer list-none">
+          <summary class="flex items-center justify-between gap-4 font-bold text-sm text-[#0f3d3a] cursor-pointer list-none">
             <span>How do I install the Android APK on my phone?</span>
             <span class="text-lg font-bold text-slate-400 group-open:rotate-45 transition-transform">+</span>
           </summary>
@@ -566,7 +554,7 @@
         </details>
 
         <details class="rounded-2xl border border-slate-200 p-4 group">
-          <summary class="flex items-center justify-between gap-4 font-bold text-sm text-[#1D2759] cursor-pointer list-none">
+          <summary class="flex items-center justify-between gap-4 font-bold text-sm text-[#0f3d3a] cursor-pointer list-none">
             <span>Can I explore the app without a college login?</span>
             <span class="text-lg font-bold text-slate-400 group-open:rotate-45 transition-transform">+</span>
           </summary>
@@ -576,7 +564,7 @@
         </details>
 
         <details class="rounded-2xl border border-slate-200 p-4 group">
-          <summary class="flex items-center justify-between gap-4 font-bold text-sm text-[#1D2759] cursor-pointer list-none">
+          <summary class="flex items-center justify-between gap-4 font-bold text-sm text-[#0f3d3a] cursor-pointer list-none">
             <span>Is my personal data stored inside the gate barcode?</span>
             <span class="text-lg font-bold text-slate-400 group-open:rotate-45 transition-transform">+</span>
           </summary>

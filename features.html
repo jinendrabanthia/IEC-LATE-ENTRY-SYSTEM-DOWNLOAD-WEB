@@ -11,25 +11,45 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/loader-about.css" />
 </head>
-<body class="antialiased">
+<body class="antialiased relative overflow-x-hidden">
+  <!-- Loader Screen -->
+  <div id="loader-screen" class="loader-screen" role="status" aria-label="Loading Hostel Management System" aria-busy="true">
+    <div class="loader-bg" aria-hidden="true"></div>
+    <div class="loader-content">
+      <div class="loader-logo-ring"><img src="assets/logos/app-logo.jpg" alt="Hostel Management App Logo" class="loader-logo" loading="eager" /></div>
+      <div class="loader-tagline">
+        <span class="loader-tagline-main">FOR ITER DEVELOPED BY STUDENTS OF ITER</span>
+        <span class="loader-tagline-sub">Hostel Management System</span>
+      </div>
+      <div class="loader-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Loading progress"><div class="loader-progress-bar"></div></div>
+      <div class="loader-steps" aria-live="polite" aria-label="Initialization steps">
+        <span class="loader-step" data-step="1">Initializing</span>
+        <span class="loader-step" data-step="2">Loading Assets</span>
+        <span class="loader-step" data-step="3">Preparing UI</span>
+        <span class="loader-step" data-step="4">Ready</span>
+      </div>
+      <span class="loader-version">v1.0.0</span>
+    </div>
+  </div>
   <!-- Sticky Top Navigation -->
-  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/85 border-b border-indigo-950/10">
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/85 border-b border-teal-950/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16">
         <a href="index.html" class="flex items-center gap-3">
           <img src="assets/logos/app-logo.jpg" alt="Hostel Management App Logo" class="w-10 h-10 rounded-full object-cover shadow-sm" />
           <div>
-            <span class="block font-bold text-[#1D2759] text-base leading-tight">Hostel Management</span>
+            <span class="block font-bold text-[#0f3d3a] text-base leading-tight">Hostel Management</span>
             <span class="block text-xs text-slate-500 font-medium">Late-Entry &amp; Gate Platform</span>
           </div>
         </a>
 
         <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600" aria-label="Main Navigation">
-          <a href="index.html" class="hover:text-[#1D2759] transition-colors">Overview</a>
-          <a href="features.html" class="text-[#1D2759] border-b-2 border-[#1D2759] pb-0.5">Features &amp; Roles</a>
-          <a href="about.html" class="hover:text-[#1D2759] transition-colors">About</a>
-          <a href="faq.html" class="hover:text-[#1D2759] transition-colors">FAQ</a>
+          <a href="index.html" class="hover:text-[#0f3d3a] transition-colors">Overview</a>
+          <a href="features.html" class="text-[#0f3d3a] border-b-2 border-[#0f3d3a] pb-0.5">Features &amp; Roles</a>
+          <a href="about.html" class="hover:text-[#0f3d3a] transition-colors">About</a>
+          <a href="faq.html" class="hover:text-[#0f3d3a] transition-colors">FAQ</a>
           <a href="download.html" class="btn-navy px-5 py-2.5 text-sm inline-flex items-center gap-2">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3" />
@@ -38,7 +58,7 @@
           </a>
         </nav>
 
-        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Toggle navigation" class="md:hidden p-2 rounded-xl text-[#1D2759] hover:bg-[#EAE6F7] cursor-pointer">
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Toggle navigation" class="md:hidden p-2 rounded-xl text-[#0f3d3a] hover:bg-[#d7f0ec] cursor-pointer">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
@@ -46,9 +66,9 @@
       </div>
     </div>
 
-    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-indigo-950/10 px-4 py-4 space-y-3">
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-teal-950/10 px-4 py-4 space-y-3">
       <a href="index.html" class="block px-3 py-2 rounded-xl text-slate-600 hover:bg-slate-50 font-semibold text-sm">Overview</a>
-      <a href="features.html" class="block px-3 py-2 rounded-xl bg-[#EAE6F7] text-[#1D2759] font-semibold text-sm">Features &amp; Roles</a>
+      <a href="features.html" class="block px-3 py-2 rounded-xl bg-[#d7f0ec] text-[#0f3d3a] font-semibold text-sm">Features &amp; Roles</a>
       <a href="about.html" class="block px-3 py-2 rounded-xl text-slate-600 hover:bg-slate-50 font-semibold text-sm">About</a>
       <a href="faq.html" class="block px-3 py-2 rounded-xl text-slate-600 hover:bg-slate-50 font-semibold text-sm">FAQ</a>
       <a href="download.html" class="btn-navy w-full py-2.5 text-sm flex items-center justify-center gap-2">Download Android APK</a>
@@ -59,7 +79,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
       <!-- Page Header -->
       <div class="max-w-3xl">
-        <h1 class="text-3xl sm:text-5xl font-extrabold text-[#1D2759]">One APK, Six Dedicated Role Experiences</h1>
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-[#0f3d3a]">One APK, Six Dedicated Role Experiences</h1>
         <p class="text-slate-600 mt-4 text-lg">
           Every account signs into a tailored interface enforced by Spring Security RBAC and hostel-level data isolation. Select a role below to inspect its screens and permissions.
         </p>
@@ -79,8 +99,8 @@
         <!-- Panel 1: Super Admin -->
         <div data-role-panel="super-admin" class="app-card p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-7 space-y-4">
-            <span class="inline-block px-3 py-1 rounded-full bg-[#EAE6F7] text-[#1D2759] text-xs font-bold">Global System Authority</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1D2759]">Super Admin Console</h2>
+            <span class="inline-block px-3 py-1 rounded-full bg-[#d7f0ec] text-[#0f3d3a] text-xs font-bold">Global System Authority</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0f3d3a]">Super Admin Console</h2>
             <p class="text-slate-600">Full visibility across all hostels, user accounts, security keys, and system-wide audit trails.</p>
             <ul class="space-y-2.5 text-sm text-slate-700 pt-2">
               <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">&#10003;</span> Create, update, deactivate accounts and assign roles across hostels.</li>
@@ -102,8 +122,8 @@
         <!-- Panel 2: Warden -->
         <div data-role-panel="warden" class="hidden app-card p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-7 space-y-4">
-            <span class="inline-block px-3 py-1 rounded-full bg-[#EAE6F7] text-[#1D2759] text-xs font-bold">Hostel Operations</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1D2759]">Hostel Dashboard / Warden</h2>
+            <span class="inline-block px-3 py-1 rounded-full bg-[#d7f0ec] text-[#0f3d3a] text-xs font-bold">Hostel Operations</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0f3d3a]">Hostel Dashboard / Warden</h2>
             <p class="text-slate-600">Manage hostel-specific attendance, room/bed capacity, inside/outside student tracking, and delegation.</p>
             <ul class="space-y-2.5 text-sm text-slate-700 pt-2">
               <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">&#10003;</span> Live counts of students Inside, Outside, On Approved Leave, and Pending.</li>
@@ -126,7 +146,7 @@
         <div data-role-panel="guard" class="hidden app-card p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-7 space-y-4">
             <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">Gate Security</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1D2759]">Gate Guard &amp; Barcode Scanner</h2>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0f3d3a]">Gate Guard &amp; Barcode Scanner</h2>
             <p class="text-slate-600">Fast, privacy-minimal verification screen built for high-throughput campus gates.</p>
             <ul class="space-y-2.5 text-sm text-slate-700 pt-2">
               <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">&#10003;</span> Scan opaque student barcode/QR tokens with instant Entry/Exit detection.</li>
@@ -145,12 +165,12 @@
         <!-- Panel 4: Faculty -->
         <div data-role-panel="faculty" class="hidden app-card p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-7 space-y-4">
-            <span class="inline-block px-3 py-1 rounded-full bg-pink-50 text-pink-600 text-xs font-bold">Late-Entry Authority</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1D2759]">Admin / Faculty / Student Affairs</h2>
-            <p class="text-slate-600">Reviews late-entry requests, enforces the 5/year quota, and approves coordinator registrations.</p>
+            <span class="inline-block px-3 py-1 rounded-full bg-orange-50 text-orange-600 text-xs font-bold">Late-Entry Authority</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0f3d3a]">Admin / Faculty / Student Affairs</h2>
+            <p class="text-slate-600">Reviews late-entry requests, enforces the 5/month quota, and approves coordinator registrations.</p>
             <ul class="space-y-2.5 text-sm text-slate-700 pt-2">
               <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">&#10003;</span> Approve or reject student late-entry requests with mandatory audit tracking.</li>
-              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">&#10003;</span> Authorize emergency overrides beyond the 5-entry yearly cap when justified.</li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">&#10003;</span> Authorize emergency overrides beyond the 5-entry monthly cap when justified.</li>
               <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">&#10003;</span> Approve or reject Student Coordinator registrations and review hostel reports.</li>
             </ul>
           </div>
@@ -165,7 +185,7 @@
         <div data-role-panel="coordinator" class="hidden app-card p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-7 space-y-4">
             <span class="inline-block px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-xs font-bold">Club &amp; Outing Permissions</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1D2759]">Student Coordinator</h2>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0f3d3a]">Student Coordinator</h2>
             <p class="text-slate-600">Verified club coordinators review assigned students' daytime outing permission requests.</p>
             <ul class="space-y-2.5 text-sm text-slate-700 pt-2">
               <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">&#10003;</span> Registers with full name, registration number, hostel, and mandatory club name.</li>
@@ -183,13 +203,13 @@
         <!-- Panel 6: Student -->
         <div data-role-panel="student" class="hidden app-card p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-7 space-y-4">
-            <span class="inline-block px-3 py-1 rounded-full bg-[#EAE6F7] text-[#1D2759] text-xs font-bold">Campus Resident</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1D2759]">Student Portal</h2>
-            <p class="text-slate-600">Digital ID barcode, outing permissions, yearly late-entry tracker, and attendance history.</p>
+            <span class="inline-block px-3 py-1 rounded-full bg-[#d7f0ec] text-[#0f3d3a] text-xs font-bold">Campus Resident</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0f3d3a]">Student Portal</h2>
+            <p class="text-slate-600">Digital ID barcode, outing permissions, monthly late-entry tracker, and attendance history.</p>
             <ul class="space-y-2.5 text-sm text-slate-700 pt-2">
               <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">&#10003;</span> View profile, hostel/room allocation, live inside/outside status, and gate barcode.</li>
               <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">&#10003;</span> Submit outing permissions &amp; late-entry requests with mandatory reasons.</li>
-              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">&#10003;</span> Track remaining yearly late-entry quota (5 max/year) and receive push alerts.</li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">&#10003;</span> Track remaining monthly late-entry quota (5 max/month) and receive push alerts.</li>
             </ul>
           </div>
           <div class="lg:col-span-5 flex justify-center">
@@ -204,16 +224,16 @@
       <section class="app-card p-6 sm:p-8">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
           <div>
-            <h2 class="text-xl font-extrabold text-[#1D2759]">Yearly Late-Entry Policy Enforcement</h2>
-            <p class="text-sm text-slate-600 mt-1">Only approved, valid requests consume quota. Counter resets automatically on the 1st of every calendar year.</p>
+            <h2 class="text-xl font-extrabold text-[#0f3d3a]">Monthly Late-Entry Policy Enforcement</h2>
+            <p class="text-sm text-slate-600 mt-1">Only approved, valid requests consume quota. Counter resets automatically on the 1st of every calendar month.</p>
           </div>
-          <span class="px-4 py-1.5 rounded-full bg-rose-50 text-rose-700 text-xs font-bold self-start">Max 5 Approved / Year</span>
+          <span class="px-4 py-1.5 rounded-full bg-orange-50 text-orange-700 text-xs font-bold self-start">Max 5 Approved / Month</span>
         </div>
 
         <div class="overflow-x-auto">
           <table class="w-full text-left border-collapse text-sm">
             <thead>
-              <tr class="bg-[#1D2759] text-white">
+              <tr class="bg-[#0f3d3a] text-white">
                 <th class="py-3 px-4 rounded-tl-xl font-semibold">Approved Entries</th>
                 <th class="py-3 px-4 font-semibold">Remaining Quota</th>
                 <th class="py-3 px-4 rounded-tr-xl font-semibold">System Behavior</th>
@@ -221,13 +241,13 @@
             </thead>
             <tbody class="divide-y divide-slate-100">
               <tr>
-                <td class="py-3 px-4 font-semibold text-[#1D2759]">1 to 4 entries</td>
+                <td class="py-3 px-4 font-semibold text-[#0f3d3a]">1 to 4 entries</td>
                 <td class="py-3 px-4 text-emerald-700 font-semibold">4 down to 1 remaining</td>
                 <td class="py-3 px-4 text-slate-600">Normal request allowed; notifies Student, Main Office &amp; Warden.</td>
               </tr>
               <tr>
-                <td class="py-3 px-4 font-semibold text-[#1D2759]">5 entries (Limit reached)</td>
-                <td class="py-3 px-4 text-rose-600 font-semibold">0 remaining</td>
+                <td class="py-3 px-4 font-semibold text-[#0f3d3a]">5 entries (Limit reached)</td>
+                <td class="py-3 px-4 text-orange-600 font-semibold">0 remaining</td>
                 <td class="py-3 px-4 text-slate-600">Further normal requests are blocked; action will be taken and an automatic notification is sent to the Hostel Warden and Student Affairs.</td>
               </tr>
             </tbody>
@@ -238,7 +258,7 @@
   </main>
 
   <!-- Global Footer -->
-  <footer class="bg-white border-t border-indigo-950/10 mt-auto">
+  <footer class="bg-white border-t border-teal-950/10 mt-auto">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
       <div class="mb-8 flex flex-col items-center justify-center gap-3">
         <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-slate-400">Powered by</p>
@@ -254,7 +274,7 @@
               <img src="assets/logos/iec-club-logo.jpg" alt="Innovation &amp; Entrepreneurship Cell Logo" class="w-full h-full object-cover scale-110" />
             </div>
             <div class="text-left min-w-0">
-              <p class="text-xs sm:text-base font-extrabold text-[#1D2759] tracking-tight leading-tight">
+              <p class="text-xs sm:text-base font-extrabold text-[#0f3d3a] tracking-tight leading-tight">
                 Innovation &amp; Entrepreneurship Cell
               </p>
               <p class="text-[11px] sm:text-xs font-medium text-slate-500 mt-0.5">IEC Campus Technical &amp; Product Initiative</p>
@@ -266,9 +286,9 @@
       <div id="contact" class="pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
         <p>&copy; 2026 Late Entry Management</p>
         <div class="flex flex-wrap items-center justify-center gap-6 font-medium">
-          <a href="features.html" class="hover:text-[#1D2759]">Features</a>
-          <a href="download.html" class="hover:text-[#1D2759]">Download APK</a>
-          <a href="mailto:iec@college.edu?subject=Hostel%20Management%20APK%20Support" class="text-[#1D2759] font-bold hover:underline">Contact Us</a>
+          <a href="features.html" class="hover:text-[#0f3d3a]">Features</a>
+          <a href="download.html" class="hover:text-[#0f3d3a]">Download APK</a>
+          <a href="mailto:iec@college.edu?subject=Hostel%20Management%20APK%20Support" class="text-[#0f3d3a] font-bold hover:underline">Contact Us</a>
         </div>
       </div>
     </div>

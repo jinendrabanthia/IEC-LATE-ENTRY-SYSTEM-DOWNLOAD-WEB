@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About — Late Entry Management System</title>
-  <meta name="description" content="About the Late Entry Management System for campus hostels." />
+  <title>About — Hostel Management System | CLUB IEC</title>
+  <meta name="description" content="What the Hostel Management System does: late entry requests, permission approvals, barcode gate scans, warden attendance, bulk CSV upload and alerts for the hostel office and warden." />
   <link rel="icon" type="image/jpeg" href="assets/logos/app-logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,31 +13,17 @@
   <link rel="stylesheet" href="styles/main.css" />
   <link rel="stylesheet" href="styles/loader-about.css" />
 </head>
-<body class="antialiased bg-white">
+<body class="antialiased bg-white relative overflow-x-hidden">
   <!-- Loader Screen -->
   <div id="loader-screen" class="loader-screen" role="status" aria-label="Loading Hostel Management System" aria-busy="true">
     <div class="loader-bg" aria-hidden="true"></div>
-    <div class="loader-orbit" aria-hidden="true">
-      <div class="loader-orbit-item" style="--orbit-radius: 180px; --orbit-duration: 20s; --item-size: 48px; --orbit-delay: 0s;">
-        <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-      </div>
-      <div class="loader-orbit-item" style="--orbit-radius: 220px; --orbit-duration: 25s; --item-size: 36px; --orbit-delay: -6s;">
-        <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-      </div>
-      <div class="loader-orbit-item" style="--orbit-radius: 150px; --orbit-duration: 18s; --item-size: 32px; --orbit-delay: -12s;">
-        <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-      </div>
-      <div class="loader-orbit-item" style="--orbit-radius: 250px; --orbit-duration: 30s; --item-size: 28px; --orbit-delay: -18s;">
-        <img src="assets/logos/iec-club-logo.jpg" alt="" loading="lazy" />
-      </div>
-    </div>
     <div class="loader-content">
       <div class="loader-logo-ring">
-        <img src="assets/logos/iec-club-logo.jpg" alt="CLUB IEC Logo" class="loader-logo" loading="eager" />
+        <img src="assets/logos/app-logo.jpg" alt="Hostel Management App Logo" class="loader-logo" loading="eager" />
       </div>
       <div class="loader-tagline">
         <span class="loader-tagline-main">FOR ITER DEVELOPED BY STUDENTS OF ITER</span>
-        <span class="loader-tagline-sub">Innovation &amp; Entrepreneurship Cell</span>
+        <span class="loader-tagline-sub">Hostel Management System</span>
       </div>
       <div class="loader-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Loading progress">
         <div class="loader-progress-bar"></div>
@@ -48,25 +34,27 @@
         <span class="loader-step" data-step="3">Preparing UI</span>
         <span class="loader-step" data-step="4">Ready</span>
       </div>
-      <span class="loader-version">v1.0.0 &bull; CLUB IEC</span>
+      <span class="loader-version">v1.0.0</span>
     </div>
   </div>
+
+
   <header class="sticky top-0 z-50 backdrop-blur-md bg-white/95 border-b border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16">
         <a href="index.html" class="flex items-center gap-3">
           <img src="assets/logos/app-logo.jpg" alt="Late Entry Management App Logo" class="w-10 h-10 rounded-full object-cover shadow-sm" />
           <div>
-            <span class="block font-bold text-[#1D2759] text-base leading-tight">Hostel Management</span>
+            <span class="block font-bold text-[#0f3d3a] text-base leading-tight">Hostel Management</span>
             <span class="block text-xs text-slate-500 font-medium">Late-Entry &amp; Gate Platform</span>
           </div>
         </a>
 
         <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600" aria-label="Main Navigation">
-          <a href="index.html" class="hover:text-[#1D2759] transition-colors">Overview</a>
-          <a href="features.html" class="hover:text-[#1D2759] transition-colors">Features &amp; Roles</a>
-          <a href="about.html" class="text-[#1D2759] border-b-2 border-[#1D2759] pb-0.5">About</a>
-          <a href="faq.html" class="hover:text-[#1D2759] transition-colors">FAQ</a>
+          <a href="index.html" class="hover:text-[#0f3d3a] transition-colors">Overview</a>
+          <a href="features.html" class="hover:text-[#0f3d3a] transition-colors">Features &amp; Roles</a>
+          <a href="about.html" class="text-[#0f3d3a] border-b-2 border-[#0f3d3a] pb-0.5">About</a>
+          <a href="faq.html" class="hover:text-[#0f3d3a] transition-colors">FAQ</a>
           <a href="download.html" class="btn-navy px-5 py-2.5 text-sm inline-flex items-center gap-2">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3" />
@@ -75,7 +63,7 @@
           </a>
         </nav>
 
-        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Toggle navigation" class="md:hidden p-2 rounded-xl text-[#1D2759] hover:bg-slate-100 cursor-pointer">
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Toggle navigation" class="md:hidden p-2 rounded-xl text-[#0f3d3a] hover:bg-slate-100 cursor-pointer">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
@@ -86,48 +74,367 @@
     <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-3">
       <a href="index.html" class="block px-3 py-2 rounded-xl text-slate-600 hover:bg-slate-50 font-semibold text-sm">Overview</a>
       <a href="features.html" class="block px-3 py-2 rounded-xl text-slate-600 hover:bg-slate-50 font-semibold text-sm">Features &amp; Roles</a>
-      <a href="about.html" class="block px-3 py-2 rounded-xl bg-slate-100 text-[#1D2759] font-semibold text-sm">About</a>
+      <a href="about.html" class="block px-3 py-2 rounded-xl bg-slate-100 text-[#0f3d3a] font-semibold text-sm">About</a>
       <a href="faq.html" class="block px-3 py-2 rounded-xl text-slate-600 hover:bg-slate-50 font-semibold text-sm">FAQ</a>
       <a href="download.html" class="btn-navy w-full py-2.5 text-sm flex items-center justify-center gap-2">Download Android APK</a>
     </div>
   </header>
 
-  <main class="py-12 lg:py-16 bg-white">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      <div class="max-w-3xl space-y-3">
-        <span class="text-xs font-bold uppercase tracking-wider text-pink-600">About the Platform</span>
-        <p class="text-lg text-slate-600 leading-relaxed">
-          The Late Entry Management System digitizes every step of campus hostel movement—replacing manual paper registers with verified digital outing permissions, yearly late-entry tracking, and real-time barcode gate verification.
-        </p>
+  <main class="page-main bg-white">
+    <!-- Hero -->
+    <section class="about-hero">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="about-hero-content">
+          <span class="about-hero-badge">
+            About the Platform
+          </span>
+          <h1 class="about-hero-title">One App for <span class="highlight">Every Hostel Move</span></h1>
+          <p class="about-hero-description">
+            The Hostel Management System replaces paper registers with one fast, connected app for students, guards, wardens and faculty. Students request late entry or permission with a note. Coordinators and faculty approve. Guards scan a barcode at the gate. Wardens see who is in or out and upload attendance. Every action is logged.
+          </p>
+          <div class="cta-buttons" style="margin-top: 2rem;">
+            <a href="download.html" class="cta-btn primary">Download APK</a>
+            <a href="features.html" class="cta-btn secondary" style="color: var(--navy); border-color: rgba(29,39,89,.2);">Explore 6 Roles</a>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="grid sm:grid-cols-2 gap-6">
-        <div class="app-card p-7">
-          <h2 class="text-lg font-bold text-[#1D2759]">Role-Specific Workflows</h2>
-          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-            Tailored screens for Students, Club Coordinators, Faculty / Student Affairs, Hostel Wardens, Gate Guards, and Super Admins—each with strictly scoped permissions.
-          </p>
-        </div>
-        <div class="app-card p-7">
-          <h2 class="text-lg font-bold text-[#1D2759]">Backend-Enforced Security</h2>
-          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-            Powered by Java Spring Boot, PostgreSQL, and JWT authentication so yearly late-entry quotas, gate scans, and hostel isolation remain tamper-proof.
-          </p>
-        </div>
-        <div class="app-card p-7">
-          <h2 class="text-lg font-bold text-[#1D2759]">Opaque Barcode Gate Verification</h2>
-          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-            Students carry a signed, opaque barcode token that never exposes personal details, while guards get instant Allowed, Blocked, or Special Permission decisions.
-          </p>
-        </div>
-        <div class="app-card p-7">
-          <h2 class="text-lg font-bold text-[#1D2759]">Instant Notifications &amp; Audit Trail</h2>
-          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-            Every approval, rejection, and gate scan is logged with timestamps and delivered asynchronously to Students, Wardens, and Student Affairs.
-          </p>
+    <!-- Stats -->
+    <section class="pb-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="stats-grid scroll-reveal zoom">
+          <div class="stat-card">
+            <div class="stat-value"><span data-count="6">6</span></div>
+            <div class="stat-label">Roles in One App</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value"><span data-count="5">5</span> / mo</div>
+            <div class="stat-label">Late Entries Allowed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value"><span data-count="55">55</span>L+</div>
+            <div class="stat-label">Records at a Time</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">&lt;<span data-count="300">300</span>ms</div>
+            <div class="stat-label">Gate Scan Target</div>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
+
+    <!-- What the app does -->
+    <section class="py-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="section-header scroll-reveal">
+          <span class="section-badge">
+            What the App Does
+          </span>
+          <h2 class="section-title">Everything a Hostel Needs, <span class="highlight">in One Place</span></h2>
+          <p class="section-description">From a student's late entry request to a guard's gate scan and a warden's attendance upload — the whole flow stays connected.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card scroll-reveal delay-1">
+            <div class="feature-icon bg-rose">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+            </div>
+            <h3 class="feature-title">Late Entry Requests</h3>
+            <p class="feature-description">A student submits a late entry request from the student dashboard and writes a note that says why. The student sees the request status and the remaining monthly quota.</p>
+          </article>
+
+          <article class="feature-card scroll-reveal delay-2">
+            <div class="feature-icon bg-cyan">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+            </div>
+            <h3 class="feature-title">Permission Requests</h3>
+            <p class="feature-description">A student asks for outing permission with a reason. The student coordinator approves or rejects the request. No note means no request.</p>
+          </article>
+
+          <article class="feature-card scroll-reveal delay-3">
+            <div class="feature-icon bg-purple">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h3v3h-3zM20 14v6h-3" /></svg>
+            </div>
+            <h3 class="feature-title">Gate Barcode Scanner</h3>
+            <p class="feature-description">A guard scans the student barcode at entry or exit. The app shows Allowed or Blocked with the reason. Every scan is logged.</p>
+          </article>
+
+          <article class="feature-card scroll-reveal delay-4">
+            <div class="feature-icon bg-gold">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5M5 9.5V21h14V9.5M9 21v-6h6v6" /></svg>
+            </div>
+            <h3 class="feature-title">Hostel Dashboard</h3>
+            <p class="feature-description">The warden sees who is in or out, recent entries and exits, and pending requests for their hostel — live on one screen.</p>
+          </article>
+
+          <article class="feature-card scroll-reveal delay-1">
+            <div class="feature-icon bg-emerald">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z" /></svg>
+            </div>
+            <h3 class="feature-title">Guard Late-Entry List</h3>
+            <p class="feature-description">Guards see which students are expected late today. A search bar finds any student in seconds.</p>
+          </article>
+
+          <article class="feature-card scroll-reveal delay-2">
+            <div class="feature-icon bg-navy">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" /></svg>
+            </div>
+            <h3 class="feature-title">Warden Attendance</h3>
+            <p class="feature-description">Wardens mark and upload attendance directly from the app. No paper sheets, no manual re-entry.</p>
+          </article>
+
+          <article class="feature-card scroll-reveal delay-3">
+            <div class="feature-icon bg-rose">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5-5 5 5M12 5v12" /></svg>
+            </div>
+            <h3 class="feature-title">Bulk CSV Upload</h3>
+            <p class="feature-description">Add many students at once from a CSV file. Each row carries the student's room number, so allocation is done in one upload.</p>
+          </article>
+
+          <article class="feature-card scroll-reveal delay-4">
+            <div class="feature-icon bg-cyan">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.4-1.4A2 2 0 0118 14.2V11a6 6 0 10-12 0v3.2c0 .5-.2 1-.6 1.4L4 17h5m6 0a3 3 0 11-6 0" /></svg>
+            </div>
+            <h3 class="feature-title">Alerts to Office &amp; Warden</h3>
+            <p class="feature-description">Every late entry alert goes to the hostel main office and the warden. Both stay informed at the same time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Principles -->
+    <section class="py-14 bg-slate-50/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="section-header scroll-reveal">
+          <span class="section-badge">
+            Rules of the System
+          </span>
+          <h2 class="section-title">Built on <span class="highlight">Clear Principles</span></h2>
+          <p class="section-description">These rules are enforced by the backend, so they cannot be bypassed from the app.</p>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card scroll-reveal delay-1">
+            <span class="principle-number">01</span>
+            <div class="principle-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg></div>
+            <h3 class="principle-title">5 Late Entries per Month</h3>
+            <p class="principle-description">A student can have only 5 late entries in one month. The quota resets on the 1st of every month.</p>
+          </article>
+
+          <article class="principle-card scroll-reveal delay-2">
+            <span class="principle-number">02</span>
+            <div class="principle-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.4-1.4A2 2 0 0118 14.2V11a6 6 0 10-12 0v3.2c0 .5-.2 1-.6 1.4L4 17h5m6 0a3 3 0 11-6 0" /></svg></div>
+            <h3 class="principle-title">Alerts to Both</h3>
+            <p class="principle-description">Every late entry alert goes to the hostel main office and the warden. Both get the message.</p>
+          </article>
+
+          <article class="principle-card scroll-reveal delay-3">
+            <span class="principle-number">03</span>
+            <div class="principle-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg></div>
+            <h3 class="principle-title">Club Name at Signup</h3>
+            <p class="principle-description">A student gives their club name in the profile. The coordinator approves the registration. A super admin or faculty member can also approve it.</p>
+          </article>
+
+          <article class="principle-card scroll-reveal delay-4">
+            <span class="principle-number">04</span>
+            <div class="principle-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.4-9.4a2 2 0 112.8 2.8L11.8 15.8 8 17l1.2-3.8 9.4-9.6z" /></svg></div>
+            <h3 class="principle-title">Note is Required</h3>
+            <p class="principle-description">A student must write why they need permission. No note, no request.</p>
+          </article>
+
+          <article class="principle-card scroll-reveal delay-1">
+            <span class="principle-number">05</span>
+            <div class="principle-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h12a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM8 10h8M8 14h5" /></svg></div>
+            <h3 class="principle-title">Student Dashboard</h3>
+            <p class="principle-description">Students see their requests, status, monthly quota and gate barcode in one dashboard.</p>
+          </article>
+
+          <article class="principle-card scroll-reveal delay-2">
+            <span class="principle-number">06</span>
+            <div class="principle-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z" /></svg></div>
+            <h3 class="principle-title">Guard Late-Entry List</h3>
+            <p class="principle-description">Guards see who is coming late today. A search bar finds any student fast.</p>
+          </article>
+
+          <article class="principle-card scroll-reveal delay-3">
+            <span class="principle-number">07</span>
+            <div class="principle-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" /></svg></div>
+            <h3 class="principle-title">Attendance from the App</h3>
+            <p class="principle-description">Wardens upload attendance directly from the app. The record is saved at once.</p>
+          </article>
+
+          <article class="principle-card scroll-reveal delay-4">
+            <span class="principle-number">08</span>
+            <div class="principle-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5-5 5 5M12 5v12" /></svg></div>
+            <h3 class="principle-title">Bulk CSV Upload</h3>
+            <p class="principle-description">Upload many students at once from a CSV file, with their room number in each row.</p>
+          </article>
+
+          <article class="principle-card scroll-reveal delay-1">
+            <span class="principle-number">09</span>
+            <div class="principle-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" /></svg></div>
+            <h3 class="principle-title">Built to Scale</h3>
+            <p class="principle-description">The system is designed to handle 55 lakh records at a time without slowing down.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roles -->
+    <section class="py-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="section-header scroll-reveal">
+          <span class="section-badge">
+            Who Uses It
+          </span>
+          <h2 class="section-title">Six Roles, <span class="highlight">One System</span></h2>
+          <p class="section-description">Each role sees only what it needs. Permissions are checked by the backend on every request.</p>
+        </div>
+
+        <div class="roles-grid">
+          <article class="role-card scroll-reveal delay-1" style="--card-accent: linear-gradient(90deg, #0f3d3a, #0369a1);">
+            <div class="role-icon" style="background: rgba(29,39,89,.1); color: var(--navy);">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M10.3 4.3a1 1 0 011.4 0l1 1a1 1 0 001 .3l1.4-.4a1 1 0 011.2.7l.4 1.4a1 1 0 00.6.6l1.4.4a1 1 0 01.7 1.2l-.4 1.4a1 1 0 00.3 1l1 1a1 1 0 010 1.4l-1 1a1 1 0 00-.3 1l.4 1.4a1 1 0 01-.7 1.2l-1.4.4a1 1 0 00-.6.6l-.4 1.4a1 1 0 01-1.2.7l-1.4-.4a1 1 0 00-1 .3l-1 1a1 1 0 01-1.4 0l-1-1a1 1 0 00-1-.3l-1.4.4a1 1 0 01-1.2-.7l-.4-1.4a1 1 0 00-.6-.6l-1.4-.4a1 1 0 01-.7-1.2l.4-1.4a1 1 0 00-.3-1l-1-1a1 1 0 010-1.4l1-1a1 1 0 00.3-1l-.4-1.4a1 1 0 01.7-1.2l1.4-.4a1 1 0 00.6-.6l.4-1.4a1 1 0 011.2-.7l1.4.4a1 1 0 001-.3l1-1zM12 15a3 3 0 100-6 3 3 0 000 6z" /></svg>
+            </div>
+            <h3 class="role-title">Super Admin</h3>
+            <p class="role-subtitle">System Owner</p>
+            <p class="role-description">Assign roles, rotate JWT keys, view logs and all data.</p>
+            <div class="role-features">
+              <span class="role-tag">Role Assignment</span>
+              <span class="role-tag">JWT Key Rotation</span>
+              <span class="role-tag">Audit Logs</span>
+            </div>
+          </article>
+
+          <article class="role-card scroll-reveal delay-2" style="--card-accent: linear-gradient(90deg, #ea580c, #0ea5e9);">
+            <div class="role-icon" style="background: var(--rose-bg); color: var(--rose);">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0v7m0-7l6-3.3V15M6 11.7V15l6 3.3" /></svg>
+            </div>
+            <h3 class="role-title">Admin (Faculty / Student Affairs)</h3>
+            <p class="role-subtitle">Late-Entry Authority</p>
+            <p class="role-description">Approve late entry requests and coordinator registrations.</p>
+            <div class="role-features">
+              <span class="role-tag">Approve Late Entry</span>
+              <span class="role-tag">Approve Signups</span>
+            </div>
+          </article>
+
+          <article class="role-card scroll-reveal delay-3" style="--card-accent: linear-gradient(90deg, #f59e0b, #ea580c);">
+            <div class="role-icon" style="background: rgba(251,191,36,.14); color: var(--amber);">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5M5 9.5V21h14V9.5M9 21v-6h6v6" /></svg>
+            </div>
+            <h3 class="role-title">Hostel Dashboard (Warden)</h3>
+            <p class="role-subtitle">Hostel Operations</p>
+            <p class="role-description">See recent entries and exits and requests for their hostel. Upload attendance.</p>
+            <div class="role-features">
+              <span class="role-tag">In / Out Status</span>
+              <span class="role-tag">Attendance Upload</span>
+              <span class="role-tag">Late Alerts</span>
+            </div>
+          </article>
+
+          <article class="role-card scroll-reveal delay-4" style="--card-accent: linear-gradient(90deg, #059669, #0d9488);">
+            <div class="role-icon" style="background: var(--emerald-bg); color: var(--emerald);">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 4v5c0 4.4-3 8.4-7 9-4-.6-7-4.6-7-9V7l7-4zM9 12l2 2 4-4" /></svg>
+            </div>
+            <h3 class="role-title">Gate Guard (Scanner)</h3>
+            <p class="role-subtitle">Gate Security</p>
+            <p class="role-description">Scan the student barcode at entry and exit. See the late-entry list with search.</p>
+            <div class="role-features">
+              <span class="role-tag">Barcode Scan</span>
+              <span class="role-tag">Allowed / Blocked</span>
+              <span class="role-tag">Search List</span>
+            </div>
+          </article>
+
+          <article class="role-card scroll-reveal delay-1" style="--card-accent: linear-gradient(90deg, #0d9488, #0ea5e9);">
+            <div class="role-icon" style="background: rgba(6,182,212,.12); color: var(--iec-accent);">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.36-1.86M17 20H7m10 0v-2c0-.66-.13-1.28-.36-1.86M7 20H2v-2a3 3 0 015.36-1.86M7 20v-2c0-.66.13-1.28.36-1.86m0 0a5 5 0 019.28 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+            </div>
+            <h3 class="role-title">Student Coordinator</h3>
+            <p class="role-subtitle">Club &amp; Permissions</p>
+            <p class="role-description">Handle permission requests and approve student registrations for their club.</p>
+            <div class="role-features">
+              <span class="role-tag">Permission Requests</span>
+              <span class="role-tag">Club Approval</span>
+            </div>
+          </article>
+
+          <article class="role-card scroll-reveal delay-2" style="--card-accent: linear-gradient(90deg, #0369a1, #ea580c);">
+            <div class="role-icon" style="background: var(--lavender-tint); color: var(--navy);">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>
+            </div>
+            <h3 class="role-title">Student</h3>
+            <p class="role-subtitle">Campus Resident</p>
+            <p class="role-description">Submit requests, see status, and show the gate barcode from the student dashboard.</p>
+            <div class="role-features">
+              <span class="role-tag">Late Entry Request</span>
+              <span class="role-tag">Permission Request</span>
+              <span class="role-tag">Gate Barcode</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="py-14 bg-slate-50/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="section-header scroll-reveal">
+          <span class="section-badge">
+            Under the Hood
+          </span>
+          <h2 class="section-title">Built on a <span class="highlight">Strong Stack</span></h2>
+          <p class="section-description">A mobile app, a secure API and a database that is ready for 55 lakh records.</p>
+        </div>
+
+        <div class="tech-stack-grid scroll-reveal">
+          <div class="tech-item">
+            <div class="tech-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM12 12l8-4.5M12 12v9M12 12L4 7.5" /></svg>
+            </div>
+            <div class="tech-name">Flutter</div>
+            <div class="tech-desc">Mobile app for student, guard and warden</div>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10M18 15l2 2-2 2" /></svg>
+            </div>
+            <div class="tech-name">Spring Boot</div>
+            <div class="tech-desc">Backend API between app and database</div>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" /></svg>
+            </div>
+            <div class="tech-name">PostgreSQL on Neon</div>
+            <div class="tech-desc">Scalable database for 55 lakh records</div>
+          </div>
+          <div class="tech-item">
+            <div class="tech-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 18a5 5 0 01-.9-9.92A6 6 0 0118 9a4.5 4.5 0 01-.5 9H7z" /></svg>
+            </div>
+            <div class="tech-name">Oracle Cloud</div>
+            <div class="tech-desc">Backend hosting</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="cta-content scroll-reveal">
+          <h2 class="cta-title">Ready to See It in Action?</h2>
+          <p class="cta-description">Install the APK on any Android 8.0+ device, or try all 6 roles in Demo Mode.</p>
+          <div class="cta-buttons">
+            <a href="download.html" class="cta-btn primary">Download APK</a>
+            <a href="features.html" class="cta-btn secondary">Explore 6 Roles</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="bg-white border-t border-slate-200 mt-auto">
@@ -142,7 +449,7 @@
               <img src="assets/logos/iec-club-logo.jpg" alt="Innovation &amp; Entrepreneurship Cell Logo" class="w-full h-full object-cover scale-110" />
             </div>
             <div class="text-left min-w-0">
-              <p class="text-xs sm:text-base font-extrabold text-[#1D2759] tracking-tight leading-tight">
+              <p class="text-xs sm:text-base font-extrabold text-[#0f3d3a] tracking-tight leading-tight">
                 Innovation &amp; Entrepreneurship Cell
               </p>
               <p class="text-[11px] sm:text-xs font-medium text-slate-500 mt-0.5">IEC Campus Technical &amp; Product Initiative</p>
@@ -154,9 +461,9 @@
       <div id="contact" class="pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
         <p>&copy; 2026 Late Entry Management</p>
         <div class="flex flex-wrap items-center justify-center gap-6 font-medium">
-          <a href="features.html" class="hover:text-[#1D2759]">Features</a>
-          <a href="download.html" class="hover:text-[#1D2759]">Download APK</a>
-          <a href="mailto:iec@college.edu?subject=Hostel%20Management%20APK%20Support" class="text-[#1D2759] font-bold hover:underline">Contact Us</a>
+          <a href="features.html" class="hover:text-[#0f3d3a]">Features</a>
+          <a href="download.html" class="hover:text-[#0f3d3a]">Download APK</a>
+          <a href="mailto:iec@college.edu?subject=Hostel%20Management%20APK%20Support" class="text-[#0f3d3a] font-bold hover:underline">Contact Us</a>
         </div>
       </div>
     </div>
